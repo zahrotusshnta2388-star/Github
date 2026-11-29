@@ -79,6 +79,14 @@ a {
     gap: 10px;
 }
 
+.brand-logo {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+    flex-shrink: 0;
+    border-radius: 50%;
+}
+
 .brand-symbol {
     width: 31px;
     height: 31px;
@@ -1144,5 +1152,261 @@ h2 em {
 @media (max-width: 390px) {
     .gallery-card {
         height: 145px;
+    }
+}
+
+/* TAMBAHAN CSS HALAMAN INFORMASI E-CAFE */
+
+.info-hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 390px;
+    padding: 35px 10%;
+    gap: 7%;
+    align-items: center;
+    background: #f4e7da;
+}
+
+.info-hero-copy h1 {
+    max-width: 560px;
+    margin: 0 0 17px;
+    color: var(--dark);
+    font: 500 clamp(38px, 4.5vw, 55px)/1.1 var(--serif);
+    letter-spacing: -.7px;
+}
+
+.info-hero-copy h1 em,
+.info-story-copy h2 em,
+.info-section-heading h2 em,
+.info-specialty-copy h2 em,
+.info-collaboration h2 em {
+    color: var(--brown);
+    font-weight: 500;
+}
+
+.info-lead {
+    max-width: 420px;
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.85;
+}
+
+.info-hero-image {
+    height: 320px;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.info-hero-image img,
+.info-story-image img,
+.info-collab-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.info-story {
+    display: grid;
+    grid-template-columns: 1fr 1.05fr;
+    gap: 8%;
+    align-items: center;
+}
+
+.info-story-image {
+    height: 300px;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.info-story-copy h2,
+.info-section-heading h2,
+.info-specialty-copy h2,
+.info-collaboration h2 {
+    margin: 0;
+    color: var(--dark);
+    font: 500 32px/1.25 var(--serif);
+}
+
+.info-story-copy > p:not(.eyebrow),
+.info-specialty-copy > p:not(.eyebrow),
+.info-collaboration > div:last-child > p:not(.eyebrow) {
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 1.9;
+}
+
+.info-values {
+    background: #ecd3ba;
+}
+
+.info-section-heading {
+    max-width: 600px;
+}
+
+.info-section-heading > p:last-child {
+    color: #725f51;
+    font-size: 11px;
+}
+
+.info-value-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-top: 28px;
+}
+
+.info-value-grid article {
+    min-height: 160px;
+    padding: 18px 15px;
+    border-top: 1px solid #a87550;
+}
+
+.info-value-grid article > span {
+    color: var(--brown);
+    font: italic 18px var(--serif);
+}
+
+.info-value-grid h3 {
+    margin: 9px 0 5px;
+    color: var(--brown);
+    font: 600 19px var(--serif);
+}
+
+.info-value-grid article p {
+    margin: 0;
+    color: #705a4a;
+    font-size: 10px;
+    line-height: 1.8;
+}
+
+.info-specialty {
+    display: grid;
+    grid-template-columns: .9fr 1.1fr;
+    gap: 7%;
+    align-items: center;
+}
+
+.info-specialty-copy .button {
+    margin-top: 12px;
+}
+
+.info-food-photos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+.info-food-photos figure {
+    position: relative;
+    height: 245px;
+    margin: 0;
+    overflow: hidden;
+    border-radius: 10px;
+    background: #eadfd4;
+}
+
+.info-food-photos img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.info-food-photos figcaption {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    padding: 25px 12px 10px;
+    color: #fff;
+    font-size: 10px;
+    background: linear-gradient(transparent, #0009);
+}
+
+.info-collaboration {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8%;
+    align-items: center;
+    padding-top: 10px;
+    padding-bottom: 65px;
+}
+
+.info-collab-photo {
+    height: 260px;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+/* TABLET */
+@media (max-width: 850px) {
+    .info-hero {
+        padding-left: 6%;
+        padding-right: 6%;
+        gap: 5%;
+    }
+
+    .info-value-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .info-specialty {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 650px) {
+    .info-hero {
+        grid-template-columns: 1fr;
+        padding: 38px 6% 30px;
+        gap: 25px;
+    }
+
+    .info-hero-copy h1 {
+        font-size: 42px;
+    }
+
+    .info-hero-image {
+        height: 240px;
+    }
+
+    .info-story,
+    .info-collaboration {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .info-story-image {
+        height: 230px;
+    }
+
+    .info-story-copy h2,
+    .info-section-heading h2,
+    .info-specialty-copy h2,
+    .info-collaboration h2 {
+        font-size: 29px;
+    }
+
+    .info-value-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .info-value-grid article {
+        min-height: 145px;
+        padding: 14px 10px;
+    }
+
+    .info-food-photos {
+        gap: 9px;
+    }
+
+    .info-food-photos figure {
+        height: 165px;
+    }
+
+    .info-collab-photo {
+        height: 220px;
     }
 }
