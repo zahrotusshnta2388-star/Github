@@ -5,7 +5,7 @@
     --dark: #302b25;
     --ink: #34302b;
     --muted: #777168;
-    --cream: #f2e5d2;
+    --cream: #f6f4ee;
     --line: #e8e1d8;
     --serif: 'Playfair Display', Georgia, serif;
     --sans: 'DM Sans', Arial, sans-serif;
@@ -203,20 +203,31 @@ h2 em {
 }
 
 .info-hero {
+    position: relative;
+    isolation: isolate;
     display: grid;
-    min-height: 390px;
+    min-height: 450px;
     grid-template-columns: 1fr 1fr;
     align-items: center;
-    gap: 7%;
-    padding: 35px 10%;
+    gap: 8%;
+    overflow: hidden;
+    padding: 45px 10%;
     background: linear-gradient(145deg, #302b25, #211d19);
+}
+
+.info-hero::before {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    content: "";
+    background: radial-gradient(ellipse at 82% 18%, rgba(215, 167, 115, .18), transparent 38%);
 }
 
 .info-hero-copy h1 {
     max-width: 560px;
     margin: 0 0 17px;
     color: var(--cream);
-    font: 500 clamp(38px, 4.5vw, 55px)/1.1 var(--serif);
+    font: 500 clamp(42px, 5vw, 62px)/1.08 var(--serif);
     letter-spacing: -.7px;
 }
 
@@ -245,11 +256,27 @@ h2 em {
 }
 
 .info-hero-image {
-    height: 320px;
+    position: relative;
+    height: 355px;
     overflow: hidden;
-    border-radius: 12px;
+    border: 1px solid rgba(226, 180, 119, .35);
+    border-radius: 12px 90px 12px 12px;
     background: #eadfd4;
-    box-shadow: 0 18px 45px rgba(48, 43, 37, .16);
+    box-shadow: 0 22px 55px rgba(0, 0, 0, .28);
+}
+
+.info-hero-image::after {
+    position: absolute;
+    inset: 45% 0 0;
+    display: flex;
+    align-items: flex-end;
+    padding: 20px;
+    background: linear-gradient(transparent, rgba(24, 19, 15, .62));
+    color: #fff;
+    content: "RUANG KULINER • JURUSAN TEKNIK";
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.4px;
 }
 
 .info-hero-image img,
@@ -269,9 +296,23 @@ h2 em {
 }
 
 .info-story-image {
+    position: relative;
     height: 300px;
     overflow: hidden;
     border-radius: 10px;
+    box-shadow: 14px 14px 0 #ecd3ba;
+}
+
+.info-story-image img,
+.info-food-photos img,
+.info-collab-photo img {
+    transition: transform .45s ease;
+}
+
+.info-story-image:hover img,
+.info-food-photos figure:hover img,
+.info-collab-photo:hover img {
+    transform: scale(1.045);
 }
 
 .info-story-copy h2,
@@ -287,7 +328,7 @@ h2 em {
 .info-specialty-copy > p:not(.eyebrow),
 .info-collaboration > div:last-child > p:not(.eyebrow) {
     color: var(--muted);
-    font-size: 11px;
+    font-size: 12px;
     line-height: 1.9;
 }
 
@@ -330,6 +371,13 @@ h2 em {
     border-top: 2px solid #d7a773;
     border-radius: 10px;
     background: rgba(255, 255, 255, .035);
+    transition: transform .2s ease, border-color .2s ease, background .2s ease;
+}
+
+.info-value-grid article:hover {
+    transform: translateY(-5px);
+    border-color: rgba(226, 180, 119, .58);
+    background: rgba(255, 255, 255, .07);
 }
 
 .info-value-grid article > span {
@@ -375,6 +423,7 @@ h2 em {
     margin: 0;
     border-radius: 10px;
     background: #eadfd4;
+    box-shadow: 0 10px 24px rgba(48, 43, 37, .12);
 }
 
 .info-food-photos img {
@@ -408,6 +457,7 @@ h2 em {
     height: 260px;
     overflow: hidden;
     border-radius: 10px;
+    box-shadow: 14px 14px 0 rgba(120, 59, 18, .12);
 }
 
 @media (max-width: 850px) {
@@ -508,6 +558,7 @@ h2 em {
 
     .info-hero-image {
         height: 240px;
+        border-top-right-radius: 60px;
     }
 
     .info-hero-copy h1 {

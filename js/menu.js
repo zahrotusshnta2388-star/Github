@@ -253,7 +253,9 @@ function tampilkanMenu(data) {
 
             this.onerror = null;
 
-            this.src = 'images/menu/default.jpg';
+            this.src = menu.kategori === 'makanan'
+                ? 'images/menu/paket_combo.jpg'
+                : 'images/menu/matcha_strawberry.jpg';
 
         };
 
