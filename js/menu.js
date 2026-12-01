@@ -272,6 +272,12 @@ function tampilkanMenu(data) {
 
         title.textContent = menu.nama;
 
+        const price = document.createElement('strong');
+
+        price.className = 'food-price';
+
+        price.textContent = `Rp ${menu.harga}.000`;
+
 
         const description = document.createElement('p');
 
@@ -280,7 +286,7 @@ function tampilkanMenu(data) {
 
 
         // Menggabungkan elemen
-        content.append(category, title, description);
+        content.append(category, title, price, description);
 
         card.append(img, content);
 
