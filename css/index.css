@@ -454,6 +454,27 @@ h2 em {
     font-weight: 600;
 }
 
+.scroll-reveal {
+    opacity: 0;
+    transform: translateY(28px) scale(.96);
+    transition: opacity .65s ease, transform .65s cubic-bezier(.2, .7, .2, 1);
+}
+
+.scroll-reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+}
+
+.gallery-card:nth-child(3n + 2),
+.menu-preview-card:nth-child(3n + 2) {
+    transition-delay: .1s;
+}
+
+.gallery-card:nth-child(3n),
+.menu-preview-card:nth-child(3n) {
+    transition-delay: .2s;
+}
+
 .footer {
     padding: 32px 10% 15px;
     background: #26221e;
@@ -487,6 +508,14 @@ h2 em {
     border-top: 1px solid #51483f;
     color: #b9afa5;
     font-size: 8px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .scroll-reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
 }
 
 @media (max-width: 850px) {

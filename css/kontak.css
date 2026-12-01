@@ -180,6 +180,64 @@ h2 em {
     text-align: left;
 }
 
+.menu-lights {
+    position: absolute;
+    top: 0;
+    right: 8%;
+    left: auto;
+    z-index: 0;
+    display: flex;
+    justify-content: space-between;
+    width: 260px;
+    height: 145px;
+    opacity: .58;
+    pointer-events: none;
+}
+
+.pendant-lamp {
+    position: relative;
+    display: block;
+    width: 1px;
+    height: 44px;
+    background: linear-gradient(rgba(226, 180, 119, .55), rgba(226, 180, 119, .12));
+}
+
+.pendant-lamp:nth-child(2) {
+    height: 58px;
+}
+
+.pendant-lamp::before {
+    position: absolute;
+    bottom: -12px;
+    left: 50%;
+    width: 34px;
+    height: 12px;
+    transform: translateX(-50%);
+    background: linear-gradient(180deg, #d6a467, #80502e);
+    clip-path: polygon(34% 0, 66% 0, 100% 100%, 0 100%);
+    content: "";
+    filter: drop-shadow(0 0 7px rgba(226, 180, 119, .35));
+}
+
+.pendant-lamp::after {
+    position: absolute;
+    bottom: -48px;
+    left: 50%;
+    width: 110px;
+    height: 45px;
+    transform: translateX(-50%);
+    background: radial-gradient(ellipse at 50% 0, rgba(226, 180, 119, .16), transparent 72%);
+    content: "";
+}
+
+.pendant-lamp:nth-child(3) {
+    height: 48px;
+}
+
+.pendant-lamp:nth-child(4) {
+    height: 38px;
+}
+
 .page-heading::before {
     position: absolute;
     top: -170px;
@@ -194,11 +252,14 @@ h2 em {
 }
 
 .page-heading .eyebrow {
+    position: relative;
+    z-index: 1;
     color: #d7a773;
 }
 
 .page-heading h1 {
     position: relative;
+    z-index: 1;
     margin: 0 0 13px;
     color: var(--cream);
     font: 500 clamp(38px, 4.5vw, 54px)/1.08 var(--serif);
@@ -210,8 +271,9 @@ h2 em {
     color: #e2b477;
 }
 
-.page-heading > p:last-child {
+.page-heading > p:last-of-type {
     position: relative;
+    z-index: 1;
     max-width: 520px;
     margin: 0;
     color: #d2c4b8;
@@ -424,6 +486,59 @@ h2 em {
     font-size: 8px;
 }
 
+.scroll-reveal {
+    opacity: 0;
+    transform: translateY(28px) scale(.96);
+    transition: opacity .65s ease, transform .65s cubic-bezier(.2, .7, .2, 1);
+}
+
+.scroll-reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+}
+
+.page-heading > .scroll-reveal:nth-child(2),
+.contact-copy > .scroll-reveal:nth-child(2),
+.map-copy > .scroll-reveal:nth-child(2) {
+    transition-delay: .1s;
+}
+
+.page-heading > .scroll-reveal:nth-child(3),
+.contact-copy > .scroll-reveal:nth-child(3),
+.map-copy > .scroll-reveal:nth-child(3) {
+    transition-delay: .2s;
+}
+
+.contact-item:nth-of-type(2) {
+    transition-delay: .1s;
+}
+
+.contact-item:nth-of-type(3) {
+    transition-delay: .2s;
+}
+
+.contact-item:nth-of-type(4) {
+    transition-delay: .3s;
+}
+
+.contact-photo.scroll-reveal,
+.map-frame.scroll-reveal {
+    transform: translateX(28px) scale(.96);
+}
+
+.contact-photo.scroll-reveal.is-visible,
+.map-frame.scroll-reveal.is-visible {
+    transform: translateX(0) scale(1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .scroll-reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}
+
 @media (max-width: 850px) {
     .header {
         padding: 0 5%;
@@ -519,6 +634,25 @@ h2 em {
 
     .page-heading {
         padding: 50px 7% 42px;
+    }
+
+    .menu-lights {
+        right: 7%;
+        left: auto;
+        width: 150px;
+        opacity: .35;
+    }
+
+    .pendant-lamp,
+    .pendant-lamp:nth-child(2),
+    .pendant-lamp:nth-child(3),
+    .pendant-lamp:nth-child(4) {
+        height: 24px;
+    }
+
+    .pendant-lamp::before {
+        width: 28px;
+        height: 10px;
     }
 
     .page-heading h1 {

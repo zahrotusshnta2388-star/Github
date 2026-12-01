@@ -174,6 +174,7 @@ function getMenuImage(nama) {
 ========================================= */
 
 const menuData = [];
+let revealObserver = null;
 
 Object.entries(RAW_MENU).forEach(([key, items]) => {
 
@@ -218,6 +219,12 @@ function tampilkanMenu(data) {
     const menuGrid = document.querySelector('#menuGrid');
 
     if (!menuGrid) return;
+
+    if (revealObserver) {
+        menuGrid.querySelectorAll('.food-card').forEach(card => {
+            revealObserver.unobserve(card);
+        });
+    }
 
     menuGrid.innerHTML = '';
 
@@ -292,6 +299,11 @@ function tampilkanMenu(data) {
 
         menuGrid.appendChild(card);
 
+        if (revealObserver) {
+            card.classList.add('scroll-reveal');
+            revealObserver.observe(card);
+        }
+
     });
 
 }
@@ -333,3 +345,31 @@ filterButtons.forEach(button => {
 ========================================= */
 
 tampilkanMenu(menuData);
+
+const revealElements = document.querySelectorAll(
+    '.page-heading-copy, .menu-category-note, .section-heading, .filter-row, ' +
+    '.section > .notice'
+);
+
+if ('IntersectionObserver' in window) {
+    revealObserver = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+            } else {
+                entry.target.classList.remove('is-visible');
+            }
+        });
+    }, {
+        threshold: 0.15
+    });
+
+    revealElements.forEach(element => element.classList.add('scroll-reveal'));
+    revealElements.forEach(element => revealObserver.observe(element));
+    document.querySelectorAll('#menuGrid .food-card').forEach(card => {
+        card.classList.add('scroll-reveal');
+        revealObserver.observe(card);
+    });
+} else {
+    revealElements.forEach(element => element.classList.add('is-visible'));
+}

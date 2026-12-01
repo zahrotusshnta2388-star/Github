@@ -460,6 +460,52 @@ h2 em {
     box-shadow: 14px 14px 0 rgba(120, 59, 18, .12);
 }
 
+.scroll-reveal {
+    opacity: 0;
+    transform: translateY(28px) scale(.96);
+    transition: opacity .65s ease, transform .65s cubic-bezier(.2, .7, .2, 1);
+}
+
+.scroll-reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+}
+
+.info-hero-copy.scroll-reveal {
+    transform: translateX(-28px);
+}
+
+.info-hero-image.scroll-reveal {
+    transform: translateX(28px) scale(.96);
+}
+
+.info-hero-copy.scroll-reveal.is-visible,
+.info-hero-image.scroll-reveal.is-visible {
+    transform: translateX(0) scale(1);
+}
+
+.info-value-grid article:nth-child(2),
+.info-food-photos figure:nth-child(2) {
+    transition-delay: .1s;
+}
+
+.info-value-grid article:nth-child(3),
+.info-food-photos figure:nth-child(3) {
+    transition-delay: .2s;
+}
+
+.info-value-grid article:nth-child(4) {
+    transition-delay: .3s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .scroll-reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}
+
 @media (max-width: 850px) {
     .header {
         padding: 0 5%;

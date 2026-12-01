@@ -21,3 +21,27 @@ if (navToggle && navigation) {
 document.querySelectorAll('[data-year]').forEach(item => {
     item.textContent = new Date().getFullYear();
 });
+
+const revealElements = document.querySelectorAll(
+    '.section-heading, .gallery-card, .menu-preview-card, .why-photo, .why-content'
+);
+
+if ('IntersectionObserver' in window) {
+    revealElements.forEach(element => element.classList.add('scroll-reveal'));
+
+    const revealObserver = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+            } else {
+                entry.target.classList.remove('is-visible');
+            }
+        });
+    }, {
+        threshold: 0.15
+    });
+
+    revealElements.forEach(element => revealObserver.observe(element));
+} else {
+    revealElements.forEach(element => element.classList.add('is-visible'));
+}
