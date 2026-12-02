@@ -1,0 +1,103 @@
+.one-page {
+    scroll-behavior: smooth;
+}
+
+.one-page #beranda,
+.one-page #informasi,
+.one-page #menu,
+.one-page #kontak {
+    scroll-margin-top: 84px;
+}
+
+.one-page .home-header {
+    border-bottom-color: rgba(255, 255, 255, .18);
+    background: rgba(24, 19, 15, .55);
+}
+
+.one-page .home-header .brand strong,
+.one-page .home-header .navigation a,
+.one-page .home-header .nav-toggle {
+    color: #fff;
+}
+
+.one-page .home-header .navigation a:hover,
+.one-page .home-header .navigation a.active {
+    border-bottom-color: #d7a773;
+    color: #f0c99d;
+}
+
+.one-page .gallery-section {
+    background: #ecd3ba;
+}
+
+.one-page .menu-showcase {
+    background: linear-gradient(145deg, #302b25, #211d19);
+    color: var(--cream);
+}
+
+.one-page .info-story,
+.one-page .info-specialty {
+    background: var(--cream);
+}
+
+.one-page .info-values .section {
+    background: transparent;
+}
+
+.one-page .info-collaboration {
+    background: #ecd3ba;
+}
+
+.one-page .map-section {
+    background: #fff;
+}
+
+.one-page .contact-page-heading {
+    display: block;
+    padding: 72px 10% 62px;
+    text-align: left;
+}
+
+.one-page .contact-page-heading > .eyebrow {
+    color: #ffe4c2;
+}
+
+.one-page .contact-page-heading > h1 {
+    margin: 0 0 13px;
+}
+
+.one-page .contact-page-heading > p:last-of-type {
+    max-width: 520px;
+    margin: 0;
+    color: #f2e8de;
+    font-size: 15px;
+}
+
+.one-page .info-story-copy h2,
+.one-page .info-section-heading h2,
+.one-page .info-specialty-copy h2,
+.one-page .info-collab-copy h2 {
+    margin: 0;
+    color: var(--dark);
+    font: 500 32px/1.25 var(--serif);
+}
+
+.one-page .info-values .info-section-heading h2 {
+    color: var(--cream);
+}
+
+.one-page .map-copy h2 {
+    margin: 0 0 10px;
+    color: var(--dark);
+    font: 500 32px/1.25 var(--serif);
+}
+
+@media (max-width: 650px) {
+    .one-page .contact-page-heading {
+        padding: 52px 7% 44px;
+    }
+
+    .one-page .home-header .navigation {
+        background: rgba(24, 19, 15, .94);
+    }
+}

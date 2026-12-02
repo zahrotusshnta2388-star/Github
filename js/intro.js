@@ -25,7 +25,10 @@
 
         const destination = new URL(link.href, window.location.href);
 
-        if (destination.origin === window.location.origin) {
+        if (
+            destination.origin === window.location.origin &&
+            destination.pathname !== window.location.pathname
+        ) {
             sessionStorage.setItem(navigationKey, destination.pathname);
         }
     });

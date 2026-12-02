@@ -4,7 +4,7 @@
     --brown: #783b12;
     --dark: #302b25;
     --ink: #34302b;
-    --muted: #777168;
+    --muted: #5f584f;
     --cream: #f6f4ee;
     --white: #fff;
     --line: #e8e1d8;
@@ -87,7 +87,7 @@ a {
 .brand small {
     margin-top: 2px;
     color: var(--muted);
-    font-size: 8px;
+    font-size: 10px;
 }
 
 .home-header .brand strong,
@@ -97,7 +97,7 @@ a {
 }
 
 .home-header .brand small {
-    color: rgba(255, 255, 255, .78);
+    color: rgba(255, 255, 255, .94);
 }
 
 .home-header .brand-logo {
@@ -163,7 +163,7 @@ a {
     border-radius: 8px;
     background: var(--brown);
     color: #fff;
-    font: 600 10px var(--sans);
+    font: 600 12px var(--sans);
     transition: .2s;
 }
 
@@ -175,7 +175,7 @@ a {
 
 .button-small {
     padding: 10px 19px;
-    font-size: 9px;
+    font-size: 11px;
 }
 
 .button-light {
@@ -187,7 +187,7 @@ a {
 .eyebrow {
     margin: 0 0 17px;
     color: var(--brown);
-    font-size: 8px;
+    font-size: 10px;
     font-weight: 700;
     letter-spacing: 1.4px;
 }
@@ -253,6 +253,10 @@ h2 em {
     font-weight: 500;
 }
 
+.home-hero .eyebrow {
+    color: #f0c99d;
+}
+
 .hero-description {
     max-width: 365px;
     color: var(--muted);
@@ -263,8 +267,8 @@ h2 em {
 .home-hero .hero-description {
     max-width: 580px;
     margin: 0;
-    color: rgba(255, 255, 255, .88);
-    font-size: 13px;
+    color: rgba(255, 255, 255, .96);
+    font-size: 15px;
 }
 
 .button-row {
@@ -281,11 +285,11 @@ h2 em {
 .hero-tags {
     margin-top: 22px;
     color: var(--brown);
-    font-size: 9px;
+    font-size: 12px;
 }
 
 .home-hero .hero-tags {
-    color: rgba(255, 255, 255, .76);
+    color: rgba(255, 255, 255, .94);
 }
 
 .section {
@@ -311,7 +315,7 @@ h2 em {
 
 .text-link {
     color: var(--brown);
-    font-size: 10px;
+    font-size: 12px;
     font-weight: 700;
 }
 
@@ -337,7 +341,7 @@ h2 em {
 
 .menu-preview-card span {
     color: var(--brown);
-    font-size: 8px;
+    font-size: 11px;
     font-weight: 700;
     letter-spacing: 1.2px;
 }
@@ -350,7 +354,7 @@ h2 em {
 .menu-preview-card p {
     margin: 0;
     color: var(--muted);
-    font-size: 10px;
+    font-size: 13px;
 }
 
 .menu-showcase {
@@ -387,7 +391,7 @@ h2 em {
 }
 
 .menu-showcase .menu-preview-card span {
-    color: #d7a773;
+    color: #f0c99d;
 }
 
 .menu-showcase .menu-preview-card h3 {
@@ -395,7 +399,7 @@ h2 em {
 }
 
 .menu-showcase .menu-preview-card p {
-    color: #d2c4b8;
+    color: #eee5dc;
 }
 
 .why-section {
@@ -425,7 +429,7 @@ h2 em {
 .why-content > p:not(.eyebrow) {
     margin: 16px 0 22px;
     color: #000;
-    font-size: 11px;
+    font-size: 14px;
     line-height: 1.9;
 }
 
@@ -436,7 +440,7 @@ h2 em {
 .gallery-description {
     max-width: 300px;
     color: var(--muted);
-    font-size: 11px;
+    font-size: 14px;
     line-height: 1.8;
 }
 
@@ -472,7 +476,7 @@ h2 em {
     padding: 30px 15px 13px;
     background: linear-gradient(transparent, rgba(0, 0, 0, .65));
     color: white;
-    font-size: 11px;
+    font-size: 12px;
     font-weight: 600;
 }
 
@@ -521,15 +525,15 @@ h2 em {
 }
 
 .footer-main > p {
-    font-size: 10px;
+    font-size: 12px;
 }
 
 .footer-bottom {
     margin-top: 22px;
     padding-top: 12px;
     border-top: 1px solid #51483f;
-    color: #b9afa5;
-    font-size: 8px;
+    color: #d4c9be;
+    font-size: 10px;
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -1,3 +1,4 @@
+(() => {
 /* =========================================
    1. DATA MENU ASLI E-CAFE
 ========================================= */
@@ -105,54 +106,35 @@ const RAW_MENU = {
     ]
 };
 
-
-/* =========================================
-   2. MENU NAVIGASI MOBILE
-========================================= */
-
 const navToggle = document.querySelector('.nav-toggle');
 const navigation = document.querySelector('.navigation');
 
-if (navToggle && navigation) {
-
+if (!document.body.classList.contains('one-page') && navToggle && navigation) {
     navToggle.addEventListener('click', () => {
-
         const opened = navigation.classList.toggle('open');
 
         navToggle.setAttribute('aria-expanded', String(opened));
         navToggle.textContent = opened ? '×' : '☰';
-
     });
 
-    // Menutup menu setelah link diklik
     navigation.querySelectorAll('a').forEach(link => {
-
         link.addEventListener('click', () => {
-
             navigation.classList.remove('open');
             navToggle.setAttribute('aria-expanded', 'false');
             navToggle.textContent = '☰';
-
         });
-
     });
+}
 
+if (!document.body.classList.contains('one-page')) {
+    document.querySelectorAll('[data-year]').forEach(item => {
+        item.textContent = new Date().getFullYear();
+    });
 }
 
 
 /* =========================================
-   3. TAHUN OTOMATIS PADA FOOTER
-========================================= */
-
-document.querySelectorAll('[data-year]').forEach(item => {
-
-    item.textContent = new Date().getFullYear();
-
-});
-
-
-/* =========================================
-   4. FUNGSI NAMA FOTO OTOMATIS
+   2. FUNGSI NAMA FOTO OTOMATIS
    FORMAT: nama_menu.jpg
 ========================================= */
 
@@ -170,7 +152,7 @@ function getMenuImage(nama) {
 
 
 /* =========================================
-   5. MENGUBAH RAW_MENU MENJADI DATA MENU
+   3. MENGUBAH RAW_MENU MENJADI DATA MENU
 ========================================= */
 
 const menuData = [];
@@ -211,7 +193,7 @@ Object.entries(RAW_MENU).forEach(([key, items]) => {
 
 
 /* =========================================
-   6. MEMBUAT KARTU MENU OTOMATIS
+   4. MEMBUAT KARTU MENU OTOMATIS
 ========================================= */
 
 function tampilkanMenu(data) {
@@ -318,7 +300,7 @@ function tampilkanMenu(data) {
 
 
 /* =========================================
-   7. FILTER KATEGORI MENU
+   5. FILTER KATEGORI MENU
 ========================================= */
 
 const filterButtons = document.querySelectorAll('[data-filter]');
@@ -382,12 +364,12 @@ if (menuSearch) {
 
 
 /* =========================================
-   8. TAMPILKAN SEMUA MENU SAAT HALAMAN DIBUKA
+   6. TAMPILKAN SEMUA MENU SAAT HALAMAN DIBUKA
 ========================================= */
 
 tampilkanMenu(menuData);
 
-const revealElements = document.querySelectorAll(
+const menuRevealElements = document.querySelectorAll(
     '.page-heading-copy, .menu-category-note, .section-heading, .menu-controls, ' +
     '.section > .notice'
 );
@@ -405,12 +387,13 @@ if ('IntersectionObserver' in window) {
         threshold: 0.15
     });
 
-    revealElements.forEach(element => element.classList.add('scroll-reveal'));
-    revealElements.forEach(element => revealObserver.observe(element));
+    menuRevealElements.forEach(element => element.classList.add('scroll-reveal'));
+    menuRevealElements.forEach(element => revealObserver.observe(element));
     document.querySelectorAll('#menuGrid .food-card').forEach(card => {
         card.classList.add('scroll-reveal');
         revealObserver.observe(card);
     });
 } else {
-    revealElements.forEach(element => element.classList.add('is-visible'));
+    menuRevealElements.forEach(element => element.classList.add('is-visible'));
 }
+})();
