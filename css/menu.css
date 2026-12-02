@@ -4,7 +4,7 @@
     --brown: #783b12;
     --dark: #302b25;
     --ink: #34302b;
-    --muted: #777168;
+    --muted: #625b53;
     --cream: #ecd3ba;
     --line: #e8e1d8;
     --serif: 'Playfair Display', Georgia, serif;
@@ -76,7 +76,7 @@ a {
 }
 
 .brand strong {
-    font-size: 13px;
+    font-size: 15px;
     font-weight: 600;
     letter-spacing: .2px;
 }
@@ -84,7 +84,7 @@ a {
 .brand small {
     margin-top: 2px;
     color: var(--muted);
-    font-size: 8px;
+    font-size: 11px;
 }
 
 .menu-header .brand strong,
@@ -116,7 +116,25 @@ a {
 .navigation a {
     padding: 25px 0;
     color: #6f685f;
-    font-size: 10px;
+    font-size: 14px;
+}
+
+.navigation a .nav-icon {
+    display: inline-flex;
+    width: 22px;
+    height: 22px;
+    align-items: center;
+    justify-content: center;
+}
+
+.navigation a .nav-icon svg {
+    width: 100%;
+    height: 100%;
+    fill: none;
+    stroke: currentColor;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-width: 1.8;
 }
 
 .navigation a:hover,
@@ -142,7 +160,7 @@ a {
     border-radius: 8px;
     background: var(--brown);
     color: #fff;
-    font: 600 10px var(--sans);
+    font: 600 13px var(--sans);
     transition: .2s;
 }
 
@@ -154,15 +172,15 @@ a {
 
 .button-small {
     padding: 10px 19px;
-    font-size: 9px;
+    font-size: 12px;
 }
 
 .eyebrow {
-    margin: 0 0 17px;
+    margin: 0 0 15px;
     color: var(--brown);
-    font-size: 8px;
+    font-size: 11px;
     font-weight: 700;
-    letter-spacing: 1.4px;
+    letter-spacing: 1.2px;
 }
 
 h1 em,
@@ -261,8 +279,8 @@ h2 em {
 }
 
 .menu-category-note span {
-    color: #d7a773;
-    font-size: 8px;
+    color: #ffe4c2;
+    font-size: 11px;
     font-weight: 700;
     letter-spacing: 1.4px;
 }
@@ -292,7 +310,7 @@ h2 em {
 }
 
 .page-heading .eyebrow {
-    color: #d7a773;
+    color: #ffe4c2;
 }
 
 .page-heading h1 {
@@ -300,7 +318,6 @@ h2 em {
     margin: 0 0 13px;
     color: var(--cream);
     font: 500 clamp(38px, 4.5vw, 54px)/1.08 var(--serif);
-    font-size: 48px;
     letter-spacing: -.7px;
 }
 
@@ -312,8 +329,8 @@ h2 em {
     position: relative;
     max-width: 520px;
     margin: 0;
-    color: #d2c4b8;
-    font-size: 12px;
+    color: #f2e8de;
+    font-size: 15px;
 }
 
 .section {
@@ -381,7 +398,7 @@ h2 em {
     grid-column: 1 / -1;
     margin-bottom: 3px;
     color: var(--brown);
-    font-size: 9px;
+    font-size: 11px;
     font-weight: 700;
     letter-spacing: 1.2px;
 }
@@ -389,7 +406,7 @@ h2 em {
 .food-card h3 {
     grid-column: 1;
     margin: 2px 0;
-    font: 600 20px var(--serif);
+    font: 600 19px var(--serif);
 }
 
 .food-price {
@@ -399,7 +416,7 @@ h2 em {
     display: block;
     white-space: nowrap;
     color: var(--brown);
-    font-size: 13px;
+    font-size: 15px;
     font-weight: 700;
 }
 
@@ -407,7 +424,8 @@ h2 em {
     grid-column: 1 / -1;
     margin-top: 5px;
     color: var(--muted);
-    font-size: 11px;
+    font-size: 14px;
+    line-height: 1.5;
 }
 
 .food-card[hidden] {
@@ -451,11 +469,11 @@ h2 em {
     outline: 0;
     background: transparent;
     color: var(--ink);
-    font: 500 11px var(--sans);
+    font: 500 14px var(--sans);
 }
 
 .menu-search input::placeholder {
-    color: #998f83;
+    color: #70675d;
 }
 
 .filter-row {
@@ -469,7 +487,7 @@ h2 em {
     border-radius: 20px;
     background: #f2e5d2;
     color: #6f685f;
-    font: 600 10px var(--sans);
+    font: 600 13px var(--sans);
     cursor: pointer;
     transition: .2s ease;
 }
@@ -484,7 +502,7 @@ h2 em {
 .notice {
     margin-top: 20px;
     color: var(--muted);
-    font-size: 9px;
+    font-size: 12px;
 }
 
 .footer {
@@ -503,7 +521,7 @@ h2 em {
 
 .footer-main > p {
     color: #c0b5aa;
-    font-size: 10px;
+    font-size: 13px;
 }
 
 .footer-bottom {
@@ -511,7 +529,7 @@ h2 em {
     padding-top: 12px;
     border-top: 1px solid #51483f;
     color: #b9afa5;
-    font-size: 8px;
+    font-size: 11px;
 }
 
 .scroll-reveal {
@@ -569,7 +587,7 @@ h2 em {
     }
 
     .navigation a {
-        font-size: 9px;
+        font-size: 14px;
     }
 
     .section {
@@ -669,11 +687,11 @@ h2 em {
     }
 
     .food-card h3 {
-        font-size: 17px;
+        font-size: 18px;
     }
 
     .food-price {
-        font-size: 11px;
+        font-size: 13px;
     }
 
     .food-card img {
