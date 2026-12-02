@@ -230,9 +230,17 @@ function tampilkanMenu(data) {
 
     if (data.length === 0) {
 
-        menuGrid.innerHTML = `
-            <p class="notice">Menu belum tersedia.</p>
-        `;
+        const kataKunci = menuSearch
+            ? menuSearch.value.trim()
+            : '';
+
+        const notice = document.createElement('p');
+        notice.className = 'notice menu-no-results';
+        notice.textContent = kataKunci
+            ? `Menu "${kataKunci}" tidak ditemukan.`
+            : 'Menu belum tersedia.';
+
+        menuGrid.appendChild(notice);
 
         return;
 
@@ -314,30 +322,63 @@ function tampilkanMenu(data) {
 ========================================= */
 
 const filterButtons = document.querySelectorAll('[data-filter]');
+const menuSearch = document.querySelector('#menuSearch');
+let kategoriAktif = 'all';
+
+function filterMenu() {
+
+    const kataKunci = menuSearch
+        ? menuSearch.value.trim().toLowerCase()
+        : '';
+
+    const hasil = menuData.filter(menu => {
+
+        const sesuaiKategori =
+            kategoriAktif === 'all' ||
+            menu.kategori === kategoriAktif;
+
+        const teksMenu = [
+            menu.nama,
+            menu.subkategori,
+            menu.deskripsi,
+            menu.kategori
+        ].join(' ').toLowerCase();
+
+        const sesuaiPencarian =
+            kataKunci === '' ||
+            teksMenu.includes(kataKunci);
+
+        return sesuaiKategori && sesuaiPencarian;
+
+    });
+
+    tampilkanMenu(hasil);
+
+}
 
 filterButtons.forEach(button => {
 
     button.addEventListener('click', () => {
 
-        const category = button.dataset.filter;
+        kategoriAktif = button.dataset.filter;
 
-        // Mengatur tombol filter aktif
         filterButtons.forEach(item => {
 
             item.classList.toggle('active', item === button);
 
         });
 
-        // Menampilkan menu sesuai kategori
-        const hasil = category === 'all'
-            ? menuData
-            : menuData.filter(menu => menu.kategori === category);
-
-        tampilkanMenu(hasil);
+        filterMenu();
 
     });
 
 });
+
+if (menuSearch) {
+
+    menuSearch.addEventListener('input', filterMenu);
+
+}
 
 
 /* =========================================
@@ -347,7 +388,7 @@ filterButtons.forEach(button => {
 tampilkanMenu(menuData);
 
 const revealElements = document.querySelectorAll(
-    '.page-heading-copy, .menu-category-note, .section-heading, .filter-row, ' +
+    '.page-heading-copy, .menu-category-note, .section-heading, .menu-controls, ' +
     '.section > .notice'
 );
 

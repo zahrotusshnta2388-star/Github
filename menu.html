@@ -105,23 +105,38 @@
             </div>
 
 
-            <!-- FILTER MENU -->
-            <div class="filter-row">
+            <!-- PENCARIAN DAN FILTER MENU -->
+            <div class="menu-controls">
 
-                <button class="filter-button active"
-                        data-filter="all">
-                    Semua
-                </button>
+                <label class="menu-search" for="menuSearch">
+                    <span aria-hidden="true">⌕</span>
+                    <input id="menuSearch"
+                           type="search"
+                           placeholder="Cari nama menu..."
+                           autocomplete="off">
+                </label>
 
-                <button class="filter-button"
-                        data-filter="makanan">
-                    Ramen
-                </button>
+                <div class="filter-row" aria-label="Filter kategori menu">
 
-                <button class="filter-button"
-                        data-filter="minuman">
-                    Coffee & Drinks
-                </button>
+                    <button class="filter-button active"
+                            type="button"
+                            data-filter="all">
+                        Semua
+                    </button>
+
+                    <button class="filter-button"
+                            type="button"
+                            data-filter="makanan">
+                        Ramen
+                    </button>
+
+                    <button class="filter-button"
+                            type="button"
+                            data-filter="minuman">
+                        Coffee & Drinks
+                    </button>
+
+                </div>
 
             </div>
 
