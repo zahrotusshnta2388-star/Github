@@ -1,4 +1,5 @@
 (() => {
+    // Track internal page changes so the welcome intro does not replay between pages.
     const navigationKey = 'ecafe-home-internal-navigation';
     const navigationEntries = performance.getEntriesByType('navigation');
     const navigationType = navigationEntries.length > 0 ? navigationEntries[0].type : '';

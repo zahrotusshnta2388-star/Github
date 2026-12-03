@@ -1,0 +1,52 @@
+:root {
+    --muted: #514a43;
+}
+
+main > section {
+    position: relative;
+    isolation: isolate;
+}
+
+/* Keep the decorative pattern behind each section's content. */
+main > section::after {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background-image: radial-gradient(circle, rgba(215, 167, 115, .3) 1px, transparent 1.2px);
+    background-size: 24px 24px;
+    content: "";
+    opacity: .35;
+    pointer-events: none;
+}
+
+.site-intro h1,
+.hero h1,
+.home-hero h1,
+.info-hero-copy h1,
+.page-heading h1,
+.section h2,
+.section-heading h2,
+.why-content h2,
+.info-story-copy h2,
+.info-section-heading h2,
+.info-collaboration h2,
+.order-flow-heading h2,
+.contact-copy h2,
+.map-copy h2,
+.one-page .info-story-copy h2,
+.one-page .info-section-heading h2,
+.one-page .info-collab-copy h2,
+.one-page .map-copy h2 {
+    font-weight: 600;
+}
+
+h1 em,
+h2 em,
+.home-hero h1 em,
+.info-hero-copy h1 em,
+.info-story-copy h2 em,
+.info-section-heading h2 em,
+.info-collaboration h2 em,
+.map-copy h2 em {
+    font-weight: 600;
+}

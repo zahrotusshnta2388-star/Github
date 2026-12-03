@@ -2,9 +2,11 @@ const navToggle = document.querySelector('.nav-toggle');
 const navigation = document.querySelector('.navigation');
 
 if (navToggle && navigation) {
-    const navigationLinks = Array.from(navigation.querySelectorAll('a[href^="#"]'));
-    const updateActiveNavigation = hash => {
-        const activeLink = navigationLinks.find(link => link.hash === hash) || navigationLinks[0];
+    const navigationLinks = Array.from(navigation.querySelectorAll('a[aria-label]'));
+    const updateActiveNavigation = (page, syncAddress = false) => {
+        const activeLink = navigationLinks.find(
+            link => link.getAttribute('aria-label').toLowerCase() === page
+        ) || navigationLinks[0];
 
         navigationLinks.forEach(link => {
             const isActive = link === activeLink;
@@ -17,6 +19,17 @@ if (navToggle && navigation) {
                 link.removeAttribute('aria-current');
             }
         });
+
+        if (syncAddress && activeLink) {
+            const destination = new URL(activeLink.getAttribute('href'), window.location.href);
+
+            // Replace the address without adding a history entry for every scroll update.
+            if (destination.pathname !== window.location.pathname || window.location.hash) {
+                window.history.replaceState(window.history.state, '', destination.pathname);
+            }
+
+            document.title = `${activeLink.getAttribute('aria-label')} | E-Cafe Engineering`;
+        }
     };
 
     navToggle.addEventListener('click', () => {
@@ -31,14 +44,11 @@ if (navToggle && navigation) {
             navigation.classList.remove('open');
             navToggle.setAttribute('aria-expanded', 'false');
             navToggle.textContent = '☰';
-            updateActiveNavigation(link.hash);
+            updateActiveNavigation(link.getAttribute('aria-label').toLowerCase());
         });
     });
 
-    updateActiveNavigation(window.location.hash);
-    window.addEventListener('hashchange', () => {
-        updateActiveNavigation(window.location.hash);
-    });
+    updateActiveNavigation('beranda');
 
     if ('IntersectionObserver' in window) {
         const navigationSections = [
@@ -46,8 +56,8 @@ if (navToggle && navigation) {
             ['informasi', '#informasi, #sejarah, #nilai, .order-flow-section, .info-collaboration'],
             ['menu', '#menu, .menu-list-section'],
             ['kontak', '#kontak, .contact-layout, .map-section']
-        ].flatMap(([hash, selector]) =>
-            Array.from(document.querySelectorAll(selector), element => ({ hash, element }))
+        ].flatMap(([page, selector]) =>
+            Array.from(document.querySelectorAll(selector), element => ({ page, element }))
         );
 
         const updateNavigationFromScroll = () => {
@@ -58,7 +68,7 @@ if (navToggle && navigation) {
             });
 
             if (currentSection) {
-                updateActiveNavigation(`#${currentSection.hash}`);
+                updateActiveNavigation(currentSection.page, true);
             }
         };
 
