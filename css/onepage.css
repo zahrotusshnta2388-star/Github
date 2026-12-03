@@ -5,6 +5,7 @@
 .one-page #beranda,
 .one-page #informasi,
 .one-page #menu,
+.one-page #alur-pesanan,
 .one-page #kontak {
     scroll-margin-top: 84px;
 }
@@ -35,8 +36,7 @@
     color: var(--cream);
 }
 
-.one-page .info-story,
-.one-page .info-specialty {
+.one-page .info-story {
     background: var(--cream);
 }
 
@@ -75,7 +75,6 @@
 
 .one-page .info-story-copy h2,
 .one-page .info-section-heading h2,
-.one-page .info-specialty-copy h2,
 .one-page .info-collab-copy h2 {
     margin: 0;
     color: var(--dark);

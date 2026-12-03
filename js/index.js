@@ -43,7 +43,7 @@ if (navToggle && navigation) {
     if ('IntersectionObserver' in window) {
         const navigationSections = [
             ['beranda', '#beranda, .gallery-section, .menu-showcase, .why-section'],
-            ['informasi', '#informasi, #sejarah, #nilai, .info-specialty, .info-collaboration'],
+            ['informasi', '#informasi, #sejarah, #nilai, .order-flow-section, .info-collaboration'],
             ['menu', '#menu, .menu-list-section'],
             ['kontak', '#kontak, .contact-layout, .map-section']
         ].flatMap(([hash, selector]) =>
@@ -79,7 +79,7 @@ const revealElements = document.querySelectorAll(
     '.gallery-section .section-heading, .gallery-card, .menu-preview-card, ' +
     '.why-photo, .why-content, .info-hero-copy, .info-hero-image, ' +
     '.info-story-image, .info-story-copy, .info-values .info-section-heading, ' +
-    '.info-value-grid article, .info-specialty-copy, .info-food-photos figure, ' +
+    '.info-value-grid article, .order-flow-heading, .order-flow-step, ' +
     '.info-collab-photo, .info-collab-copy, .contact-copy, .contact-photo, ' +
     '.map-copy, .map-frame'
 );

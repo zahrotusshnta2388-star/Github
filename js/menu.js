@@ -245,6 +245,7 @@ function tampilkanMenu(data) {
         img.alt = menu.nama;
 
         img.loading = 'lazy';
+        img.decoding = 'async';
 
         img.onerror = function () {
 

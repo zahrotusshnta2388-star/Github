@@ -24,8 +24,8 @@ document.querySelectorAll('[data-year]').forEach(item => {
 
 const revealElements = document.querySelectorAll(
     '.info-hero-copy, .info-hero-image, .info-story-image, .info-story-copy, ' +
-    '.info-section-heading, .info-value-grid article, .info-specialty-copy, ' +
-    '.info-food-photos figure, .info-collab-photo, .info-collaboration h2, ' +
+    '.info-section-heading, .info-value-grid article, .order-flow-heading, ' +
+    '.order-flow-step, .info-collab-photo, .info-collaboration h2, ' +
     '.info-collaboration h2 + p'
 );
 
