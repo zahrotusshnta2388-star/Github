@@ -1,3 +1,7 @@
+/* =========================================
+   1. IMPORT FONT & ROOT VARIABLES
+========================================= */
+
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap');
 
 :root {
@@ -8,9 +12,15 @@
     --cream: #f6f4ee;
     --white: #fff;
     --line: #e8e1d8;
+
     --serif: 'Playfair Display', Georgia, serif;
     --sans: 'DM Sans', Arial, sans-serif;
 }
+
+
+/* =========================================
+   2. RESET & GLOBAL STYLE
+========================================= */
 
 * {
     box-sizing: border-box;
@@ -39,16 +49,24 @@ a {
     text-decoration: none;
 }
 
+
+/* =========================================
+   3. HEADER & BRAND
+========================================= */
+
 .header {
     position: sticky;
     top: 0;
     z-index: 10;
+
     display: flex;
     height: 68px;
     align-items: center;
     justify-content: space-between;
+
     padding: 0 10%;
     border-bottom: 1px solid #eee9e1;
+
     background: #fff;
 }
 
@@ -90,6 +108,9 @@ a {
     font-size: 10px;
 }
 
+
+/* HEADER HOMEPAGE */
+
 .home-header .brand strong,
 .home-header .navigation a,
 .home-header .nav-toggle {
@@ -109,6 +130,11 @@ a {
     border-bottom-color: #d7a773;
     color: #f0c99d;
 }
+
+
+/* =========================================
+   4. NAVIGATION
+========================================= */
 
 .navigation {
     display: flex;
@@ -154,15 +180,23 @@ a {
     font-size: 24px;
 }
 
+
+/* =========================================
+   5. BUTTONS
+========================================= */
+
 .button {
     display: inline-flex;
     align-items: center;
     justify-content: center;
+
     padding: 12px 21px;
     border: 1px solid var(--brown);
     border-radius: 8px;
+
     background: var(--brown);
     color: #fff;
+
     font: 600 12px var(--sans);
     transition: .2s;
 }
@@ -184,6 +218,11 @@ a {
     color: #fff;
 }
 
+
+/* =========================================
+   6. TYPOGRAPHY
+========================================= */
+
 .eyebrow {
     margin: 0 0 17px;
     color: var(--brown);
@@ -198,22 +237,31 @@ h2 em {
     font-weight: 500;
 }
 
+
+/* =========================================
+   7. HERO SECTION
+========================================= */
+
 .hero {
     display: grid;
     min-height: 385px;
     grid-template-columns: 1fr 1fr;
     align-items: center;
     gap: 8%;
+
     padding: 27px 10% 30px;
 }
 
 .home-hero {
     position: relative;
     isolation: isolate;
+
     min-height: 640px;
     grid-template-columns: 1fr;
     justify-items: start;
+
     padding: 125px 10% 65px;
+
     background: url("../images/depan.jpg") center 55% / cover no-repeat;
     text-align: left;
 }
@@ -222,10 +270,20 @@ h2 em {
     position: absolute;
     inset: 0;
     z-index: 0;
+
     content: "";
+
     background:
-        linear-gradient(180deg, rgba(18, 15, 12, .52), rgba(18, 15, 12, .52)),
-        linear-gradient(90deg, rgba(18, 15, 12, .48), rgba(18, 15, 12, 0) 82%);
+        linear-gradient(
+            180deg,
+            rgba(18, 15, 12, .52),
+            rgba(18, 15, 12, .52)
+        ),
+        linear-gradient(
+            90deg,
+            rgba(18, 15, 12, .48),
+            rgba(18, 15, 12, 0) 82%
+        );
 }
 
 .home-hero .hero-text {
@@ -237,6 +295,7 @@ h2 em {
 .hero h1 {
     margin: 0 0 16px;
     color: var(--dark);
+
     font: 500 clamp(38px, 4.5vw, 54px)/1.08 var(--serif);
     letter-spacing: -.7px;
 }
@@ -244,6 +303,7 @@ h2 em {
 .home-hero h1 {
     margin-bottom: 24px;
     color: #fff;
+
     font-size: clamp(50px, 7vw, 86px);
     line-height: 1.02;
 }
@@ -267,6 +327,7 @@ h2 em {
 .home-hero .hero-description {
     max-width: 580px;
     margin: 0;
+
     color: rgba(255, 255, 255, .96);
     font-size: 15px;
 }
@@ -291,6 +352,11 @@ h2 em {
 .home-hero .hero-tags {
     color: rgba(255, 255, 255, .94);
 }
+
+
+/* =========================================
+   8. GENERAL SECTION
+========================================= */
 
 .section {
     padding: 65px 10%;
@@ -318,6 +384,11 @@ h2 em {
     font-size: 12px;
     font-weight: 700;
 }
+
+
+/* =========================================
+   9. MENU PREVIEW
+========================================= */
 
 .menu-preview {
     display: grid;
@@ -356,6 +427,9 @@ h2 em {
     color: var(--muted);
     font-size: 13px;
 }
+
+
+/* MENU SHOWCASE */
 
 .menu-showcase {
     background: linear-gradient(145deg, #302b25, #211d19);
@@ -402,9 +476,15 @@ h2 em {
     color: #eee5dc;
 }
 
+
+/* =========================================
+   10. WHY SECTION
+========================================= */
+
 .why-section {
     display: grid;
     grid-template-columns: 1fr 1fr;
+
     background: #ecd3ba;
     color: white;
 }
@@ -422,6 +502,7 @@ h2 em {
 .why-content h2 {
     margin: 0;
     color: #000;
+
     font: 500 29px/1.25 var(--serif);
     font-size: 35px;
 }
@@ -429,9 +510,15 @@ h2 em {
 .why-content > p:not(.eyebrow) {
     margin: 16px 0 22px;
     color: #000;
+
     font-size: 14px;
     line-height: 1.9;
 }
+
+
+/* =========================================
+   11. GALLERY SECTION
+========================================= */
 
 .gallery-section {
     background: #ecd3ba;
@@ -454,6 +541,7 @@ h2 em {
     position: relative;
     height: 220px;
     overflow: hidden;
+
     margin: 0;
     border-radius: 10px;
 }
@@ -472,18 +560,32 @@ h2 em {
     position: absolute;
     bottom: 0;
     left: 0;
+
     width: 100%;
     padding: 30px 15px 13px;
-    background: linear-gradient(transparent, rgba(0, 0, 0, .65));
+
+    background: linear-gradient(
+        transparent,
+        rgba(0, 0, 0, .65)
+    );
+
     color: white;
     font-size: 12px;
     font-weight: 600;
 }
 
+
+/* =========================================
+   12. SCROLL REVEAL ANIMATION
+========================================= */
+
 .scroll-reveal {
     opacity: 0;
     transform: translateY(28px) scale(.96);
-    transition: opacity .65s ease, transform .65s cubic-bezier(.2, .7, .2, 1);
+
+    transition:
+        opacity .65s ease,
+        transform .65s cubic-bezier(.2, .7, .2, 1);
 }
 
 .scroll-reveal.is-visible {
@@ -500,6 +602,11 @@ h2 em {
 .menu-preview-card:nth-child(3n) {
     transition-delay: .2s;
 }
+
+
+/* =========================================
+   13. FOOTER
+========================================= */
 
 .footer {
     padding: 32px 10% 15px;
@@ -531,20 +638,35 @@ h2 em {
 .footer-bottom {
     margin-top: 22px;
     padding-top: 12px;
+
     border-top: 1px solid #51483f;
     color: #d4c9be;
+
     font-size: 10px;
 }
 
+
+/* =========================================
+   14. REDUCED MOTION
+========================================= */
+
 @media (prefers-reduced-motion: reduce) {
+
     .scroll-reveal {
         opacity: 1;
         transform: none;
         transition: none;
     }
+
 }
 
+
+/* =========================================
+   15. TABLET RESPONSIVE
+========================================= */
+
 @media (max-width: 850px) {
+
     .header {
         padding: 0 5%;
     }
@@ -574,9 +696,18 @@ h2 em {
     .gallery-grid {
         grid-template-columns: repeat(2, 1fr);
     }
+
 }
 
+
+/* =========================================
+   16. MOBILE RESPONSIVE
+========================================= */
+
 @media (max-width: 650px) {
+
+    /* HEADER */
+
     .header {
         height: 65px;
         padding: 0 5%;
@@ -586,16 +717,21 @@ h2 em {
         display: block;
     }
 
+    /* MOBILE NAVIGATION */
+
     .navigation {
         position: absolute;
         top: 65px;
         right: 0;
         left: 0;
+
         display: none;
         flex-direction: column;
         align-items: stretch;
         gap: 0;
+
         padding: 15px 6% 22px;
+
         background: white;
         box-shadow: 0 12px 20px #0000000d;
     }
@@ -621,9 +757,13 @@ h2 em {
         border-bottom-color: var(--brown);
     }
 
+
+    /* HERO */
+
     .hero {
         grid-template-columns: 1fr;
         gap: 28px;
+
         padding-top: 38px;
         padding-bottom: 35px;
     }
@@ -631,6 +771,7 @@ h2 em {
     .home-hero {
         min-height: 600px;
         gap: 0;
+
         padding: 120px 6% 50px;
     }
 
@@ -641,6 +782,9 @@ h2 em {
     .home-hero h1 {
         font-size: clamp(42px, 11vw, 60px);
     }
+
+
+    /* GENERAL SECTION */
 
     .section {
         padding-top: 48px;
@@ -656,6 +800,9 @@ h2 em {
     .section-heading h2 {
         font-size: 30px;
     }
+
+
+    /* MENU PREVIEW */
 
     .menu-preview {
         grid-template-columns: 1fr 1fr;
@@ -678,6 +825,9 @@ h2 em {
         height: 160px;
     }
 
+
+    /* WHY SECTION */
+
     .why-section {
         grid-template-columns: 1fr;
     }
@@ -695,6 +845,9 @@ h2 em {
         font-size: 31px;
     }
 
+
+    /* FOOTER */
+
     .footer {
         padding: 28px 6% 14px;
     }
@@ -705,6 +858,9 @@ h2 em {
         gap: 10px;
     }
 
+
+    /* GALLERY */
+
     .gallery-description {
         max-width: 100%;
     }
@@ -712,9 +868,16 @@ h2 em {
     .gallery-card {
         height: 170px;
     }
+
 }
 
+
+/* =========================================
+   17. SMALL MOBILE
+========================================= */
+
 @media (max-width: 390px) {
+
     .menu-preview {
         grid-template-columns: 1fr;
     }
@@ -734,4 +897,5 @@ h2 em {
     .gallery-card {
         height: 145px;
     }
+
 }

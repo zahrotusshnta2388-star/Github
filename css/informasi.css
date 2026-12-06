@@ -1,3 +1,8 @@
+
+/* =========================================
+   1. IMPORT FONT & ROOT VARIABLES
+========================================= */
+
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap');
 
 :root {
@@ -7,9 +12,15 @@
     --muted: #777168;
     --cream: #f6f4ee;
     --line: #e8e1d8;
+
     --serif: 'Playfair Display', Georgia, serif;
     --sans: 'DM Sans', Arial, sans-serif;
 }
+
+
+/* =========================================
+   2. RESET & GLOBAL STYLE
+========================================= */
 
 * {
     box-sizing: border-box;
@@ -38,14 +49,21 @@ a {
     text-decoration: none;
 }
 
+
+/* =========================================
+   3. HEADER & BRAND
+========================================= */
+
 .header {
     position: sticky;
     top: 0;
     z-index: 10;
+
     display: flex;
     height: 68px;
     align-items: center;
     justify-content: space-between;
+
     padding: 0 10%;
     border-bottom: 1px solid #eee9e1;
     background: #fff;
@@ -87,6 +105,9 @@ a {
     font-size: 8px;
 }
 
+
+/* HEADER INFORMASI */
+
 .info-header .brand strong,
 .info-header .navigation a,
 .info-header .nav-toggle {
@@ -106,6 +127,11 @@ a {
     border-bottom-color: #d7a773;
     color: #e2b477;
 }
+
+
+/* =========================================
+   4. NAVIGATION
+========================================= */
 
 .navigation {
     display: flex;
@@ -151,15 +177,23 @@ a {
     font-size: 24px;
 }
 
+
+/* =========================================
+   5. BUTTON
+========================================= */
+
 .button {
     display: inline-flex;
     align-items: center;
     justify-content: center;
+
     padding: 12px 21px;
     border: 1px solid var(--brown);
     border-radius: 8px;
+
     background: var(--brown);
     color: #fff;
+
     font: 600 10px var(--sans);
     transition: .2s;
 }
@@ -175,6 +209,11 @@ a {
     font-size: 9px;
 }
 
+
+/* =========================================
+   6. TYPOGRAPHY
+========================================= */
+
 .eyebrow {
     margin: 0 0 17px;
     color: var(--brown);
@@ -189,9 +228,19 @@ h2 em {
     font-weight: 500;
 }
 
+
+/* =========================================
+   7. GENERAL SECTION
+========================================= */
+
 .section {
     padding: 65px 10%;
 }
+
+
+/* =========================================
+   8. FOOTER
+========================================= */
 
 .footer {
     padding: 32px 10% 15px;
@@ -220,16 +269,24 @@ h2 em {
     font-size: 8px;
 }
 
+
+/* =========================================
+   9. INFORMATION HERO
+========================================= */
+
 .info-hero {
     position: relative;
     isolation: isolate;
+
     display: grid;
     min-height: 450px;
     grid-template-columns: 1fr 1fr;
     align-items: center;
     gap: 8%;
+
     overflow: hidden;
     padding: 45px 10%;
+
     background: linear-gradient(145deg, #302b25, #211d19);
 }
 
@@ -237,14 +294,22 @@ h2 em {
     position: absolute;
     inset: 0;
     z-index: -1;
+
     content: "";
-    background: radial-gradient(ellipse at 82% 18%, rgba(215, 167, 115, .18), transparent 38%);
+
+    background: radial-gradient(
+        ellipse at 82% 18%,
+        rgba(215, 167, 115, .18),
+        transparent 38%
+    );
 }
 
 .info-hero-copy h1 {
     max-width: 560px;
     margin: 0 0 17px;
+
     color: var(--cream);
+
     font: 500 clamp(42px, 5vw, 62px)/1.08 var(--serif);
     letter-spacing: -.7px;
 }
@@ -272,12 +337,17 @@ h2 em {
     line-height: 1.85;
 }
 
+
+/* HERO IMAGE */
+
 .info-hero-image {
     position: relative;
     height: 355px;
     overflow: hidden;
+
     border: 1px solid rgba(226, 180, 119, .35);
     border-radius: 12px 90px 12px 12px;
+
     background: #eadfd4;
     box-shadow: 0 22px 55px rgba(0, 0, 0, .28);
 }
@@ -285,12 +355,20 @@ h2 em {
 .info-hero-image::after {
     position: absolute;
     inset: 45% 0 0;
+
     display: flex;
     align-items: flex-end;
+
     padding: 20px;
-    background: linear-gradient(transparent, rgba(24, 19, 15, .62));
+
+    background: linear-gradient(
+        transparent,
+        rgba(24, 19, 15, .62)
+    );
+
     color: #fff;
     content: "RUANG KULINER • JURUSAN TEKNIK";
+
     font-size: 9px;
     font-weight: 700;
     letter-spacing: 1.4px;
@@ -304,11 +382,17 @@ h2 em {
     object-fit: cover;
 }
 
+
+/* =========================================
+   10. INFORMATION STORY
+========================================= */
+
 .info-story {
     display: grid;
     grid-template-columns: 1fr 1.05fr;
     align-items: center;
     gap: 8%;
+
     background: var(--cream);
 }
 
@@ -316,6 +400,7 @@ h2 em {
     position: relative;
     height: 300px;
     overflow: hidden;
+
     border-radius: 10px;
     box-shadow: 14px 14px 0 #ecd3ba;
 }
@@ -335,6 +420,7 @@ h2 em {
 .info-collaboration h2 {
     margin: 0;
     color: var(--dark);
+
     font: 500 32px/1.25 var(--serif);
 }
 
@@ -344,6 +430,11 @@ h2 em {
     font-size: 12px;
     line-height: 1.9;
 }
+
+
+/* =========================================
+   11. INFORMATION VALUES
+========================================= */
 
 .info-values {
     background: linear-gradient(145deg, #302b25, #211d19);
@@ -370,6 +461,9 @@ h2 em {
     font-size: 11px;
 }
 
+
+/* VALUE GRID */
+
 .info-value-grid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -380,11 +474,17 @@ h2 em {
 .info-value-grid article {
     min-height: 160px;
     padding: 18px 15px;
+
     border: 1px solid rgba(226, 180, 119, .24);
     border-top: 2px solid #d7a773;
     border-radius: 10px;
+
     background: rgba(255, 255, 255, .035);
-    transition: transform .2s ease, border-color .2s ease, background .2s ease;
+
+    transition:
+        transform .2s ease,
+        border-color .2s ease,
+        background .2s ease;
 }
 
 .info-value-grid article:hover {
@@ -410,6 +510,11 @@ h2 em {
     font-size: 10px;
     line-height: 1.8;
 }
+
+
+/* =========================================
+   12. ORDER FLOW SECTION
+========================================= */
 
 .order-flow-section {
     padding: 68px 10%;
@@ -447,12 +552,17 @@ h2 em {
     font-size: 15px;
 }
 
+
+/* ORDER FLOW LIST */
+
 .order-flow-list {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 16px;
+
     margin: 0;
     padding: 0;
+
     list-style: none;
 }
 
@@ -461,9 +571,11 @@ h2 em {
     min-height: 132px;
     align-items: flex-start;
     gap: 16px;
+
     padding: 22px;
     border: 2px solid #d5c1ad;
     border-radius: 12px;
+
     background: #fff;
 }
 
@@ -471,19 +583,28 @@ h2 em {
     grid-column: 2;
 }
 
+
+/* STEP NUMBER */
+
 .order-flow-number {
     display: inline-flex;
     width: 40px;
     height: 40px;
     flex: 0 0 40px;
+
     align-items: center;
     justify-content: center;
+
     border-radius: 50%;
     background: #783b12;
     color: #fff;
+
     font-size: 13px;
     font-weight: 700;
 }
+
+
+/* STEP CONTENT */
 
 .order-flow-step h3 {
     margin: 0 0 5px;
@@ -498,33 +619,52 @@ h2 em {
     line-height: 1.55;
 }
 
+
+/* =========================================
+   13. COLLABORATION SECTION
+========================================= */
+
 .info-collaboration {
     display: grid;
     grid-template-columns: 1fr 1fr;
     align-items: center;
     gap: 8%;
+
     padding-top: 10px;
     padding-bottom: 65px;
+
     background: #ecd3ba;
 }
 
 .info-collab-photo {
     height: 260px;
     overflow: hidden;
+
     border-radius: 10px;
     box-shadow: 14px 14px 0 rgba(120, 59, 18, .12);
 }
 
+
+/* =========================================
+   14. SCROLL REVEAL ANIMATION
+========================================= */
+
 .scroll-reveal {
     opacity: 0;
     transform: translateY(28px) scale(.96);
-    transition: opacity .65s ease, transform .65s cubic-bezier(.2, .7, .2, 1);
+
+    transition:
+        opacity .65s ease,
+        transform .65s cubic-bezier(.2, .7, .2, 1);
 }
 
 .scroll-reveal.is-visible {
     opacity: 1;
     transform: translateY(0) scale(1);
 }
+
+
+/* HERO ANIMATION */
 
 .info-hero-copy.scroll-reveal {
     transform: translateX(-28px);
@@ -539,6 +679,9 @@ h2 em {
     transform: translateX(0) scale(1);
 }
 
+
+/* VALUE CARD ANIMATION DELAY */
+
 .info-value-grid article:nth-child(2) {
     transition-delay: .1s;
 }
@@ -551,15 +694,28 @@ h2 em {
     transition-delay: .3s;
 }
 
+
+/* =========================================
+   15. REDUCED MOTION
+========================================= */
+
 @media (prefers-reduced-motion: reduce) {
+
     .scroll-reveal {
         opacity: 1;
         transform: none;
         transition: none;
     }
+
 }
 
+
+/* =========================================
+   16. TABLET RESPONSIVE
+========================================= */
+
 @media (max-width: 850px) {
+
     .header {
         padding: 0 5%;
     }
@@ -589,7 +745,15 @@ h2 em {
 
 }
 
+
+/* =========================================
+   17. MOBILE RESPONSIVE
+========================================= */
+
 @media (max-width: 650px) {
+
+    /* HEADER */
+
     .header {
         height: 65px;
         padding: 0 5%;
@@ -599,16 +763,22 @@ h2 em {
         display: block;
     }
 
+
+    /* MOBILE NAVIGATION */
+
     .navigation {
         position: absolute;
         top: 65px;
         right: 0;
         left: 0;
+
         display: none;
         flex-direction: column;
         align-items: stretch;
         gap: 0;
+
         padding: 15px 6% 22px;
+
         background: white;
         box-shadow: 0 12px 20px #0000000d;
     }
@@ -630,10 +800,16 @@ h2 em {
         border-bottom-color: var(--brown);
     }
 
+
+    /* GENERAL SECTION */
+
     .section {
         padding-top: 48px;
         padding-bottom: 48px;
     }
+
+
+    /* FOOTER */
 
     .footer {
         padding: 28px 6% 14px;
@@ -644,6 +820,9 @@ h2 em {
         flex-direction: column;
         gap: 10px;
     }
+
+
+    /* HERO */
 
     .info-hero {
         grid-template-columns: 1fr;
@@ -659,6 +838,9 @@ h2 em {
     .info-hero-copy h1 {
         font-size: 42px;
     }
+
+
+    /* STORY & COLLABORATION */
 
     .info-story,
     .info-collaboration {
@@ -676,6 +858,9 @@ h2 em {
         font-size: 29px;
     }
 
+
+    /* VALUE GRID */
+
     .info-value-grid {
         grid-template-columns: 1fr 1fr;
         gap: 10px;
@@ -686,9 +871,19 @@ h2 em {
         padding: 14px 10px;
     }
 
+
+    /* COLLABORATION */
+
     .info-collaboration {
         padding: 10px 6% 65px;
     }
+
+    .info-collab-photo {
+        height: 220px;
+    }
+
+
+    /* ORDER FLOW */
 
     .order-flow-section {
         padding: 52px 7%;
@@ -712,7 +907,4 @@ h2 em {
         grid-column: auto;
     }
 
-    .info-collab-photo {
-        height: 220px;
-    }
 }

@@ -1,3 +1,4 @@
+```html
 <!DOCTYPE html>
 <html lang="id">
 
@@ -9,43 +10,73 @@
 
     <title>Menu | E-Cafe Engineering</title>
 
+    <!-- CSS -->
     <link rel="stylesheet" href="css/intro.css?v=2">
     <link rel="stylesheet" href="css/menu.css?v=28">
     <link rel="stylesheet" href="css/readability.css?v=2">
     <link rel="stylesheet" href="css/mobile-navigation.css?v=6">
+
+    <!-- JavaScript -->
     <script src="js/intro.js?v=8" defer></script>
     <script src="js/menu.js?v=4" defer></script>
 </head>
 
 <body>
 
+    <!-- INTRO -->
     <div class="site-intro" data-site-intro role="status" aria-live="polite">
+
         <div class="site-intro-content">
+
             <img class="site-intro-logo" src="images/logo.jpg" alt="">
-            <p class="site-intro-kicker">POLITEKNIK NEGERI JEMBER &middot; FAKULTAS TEKNIK</p>
-            <h1>Selamat datang di<br><span>E-Cafe Engineering</span></h1>
+
+            <p class="site-intro-kicker">
+                POLITEKNIK NEGERI JEMBER &middot; FAKULTAS TEKNIK
+            </p>
+
+            <h1>
+                Selamat datang di<br>
+                <span>E-Cafe Engineering</span>
+            </h1>
+
             <p class="site-intro-description">
                 Ruang kuliner dan kebersamaan dengan sajian bercita rasa Jepang.
             </p>
-            <div class="site-intro-progress" aria-hidden="true"><span></span></div>
-            <button class="intro-skip" type="button">Lewati intro</button>
+
+            <div class="site-intro-progress" aria-hidden="true">
+                <span></span>
+            </div>
+
+            <button class="intro-skip" type="button">
+                Lewati intro
+            </button>
+
         </div>
+
     </div>
+
 
     <!-- HEADER -->
     <header class="header menu-header">
 
+        <!-- BRAND -->
         <a class="brand" href="index.html">
-            <img src="images/logo.jpg" alt="Logo E-Cafe Engineering" class="brand-logo">
+
+            <img
+                src="images/logo.jpg"
+                alt="Logo E-Cafe Engineering"
+                class="brand-logo"
+            >
 
             <span>
                 <strong>E-Cafe Engineering</strong>
                 <small>Jurusan Teknik Polije</small>
             </span>
+
         </a>
 
 
-
+        <!-- MOBILE NAVIGATION BUTTON -->
         <button
             class="nav-toggle"
             aria-label="Buka navigasi"
@@ -54,7 +85,10 @@
             ☰
         </button>
 
+
+        <!-- NAVIGATION -->
         <nav class="navigation" aria-label="Navigasi utama">
+
             <a href="index.html" aria-label="Beranda" title="Beranda">
                 <span class="nav-icon" aria-hidden="true">
                     <svg viewBox="0 0 24 24">
@@ -63,6 +97,7 @@
                     </svg>
                 </span>
             </a>
+
             <a href="informasi.html" aria-label="Informasi" title="Informasi">
                 <span class="nav-icon" aria-hidden="true">
                     <svg viewBox="0 0 24 24">
@@ -72,13 +107,21 @@
                     </svg>
                 </span>
             </a>
-            <a class="active" href="menu.html" aria-label="Menu" aria-current="page" title="Menu">
+
+            <a
+                class="active"
+                href="menu.html"
+                aria-label="Menu"
+                aria-current="page"
+                title="Menu"
+            >
                 <span class="nav-icon" aria-hidden="true">
                     <svg viewBox="0 0 24 24">
                         <path d="M3 2v7a3 3 0 0 0 6 0V2M6 2v19M16 2c-2 2-3 5-3 9h6c0-4-1-7-3-9ZM16 11v10" />
                     </svg>
                 </span>
             </a>
+
             <a href="kontak.html" aria-label="Kontak" title="Kontak">
                 <span class="nav-icon" aria-hidden="true">
                     <svg viewBox="0 0 24 24">
@@ -86,13 +129,16 @@
                     </svg>
                 </span>
             </a>
+
         </nav>
 
     </header>
+
+
     <!-- MAIN CONTENT -->
     <main>
 
-        <!-- JUDUL HALAMAN -->
+        <!-- PAGE HEADING -->
         <section class="page-heading">
 
             <div class="menu-lights" aria-hidden="true">
@@ -103,65 +149,95 @@
             </div>
 
             <div class="page-heading-copy">
+
                 <p class="eyebrow">PILIHAN UNTUKMU</p>
 
-                <h1>Good food,<br><em>good mood.</em></h1>
+                <h1>
+                    Good food,<br>
+                    <em>good mood.</em>
+                </h1>
 
                 <p>
                     Nikmati berbagai pilihan makanan dan minuman
                     dengan cita rasa terbaik dari E-Cafe Engineering.
                 </p>
+
             </div>
 
             <div class="menu-category-note" aria-label="Jenis menu">
+
                 <span>PILIHAN UNTUKMU</span>
-                <p>Makanan <i>·</i> Minuman</p>
+
+                <p>
+                    Makanan <i>·</i> Minuman
+                </p>
+
             </div>
 
         </section>
 
-        <!-- DAFTAR MENU -->
+
+        <!-- MENU SECTION -->
         <section class="section">
 
+            <!-- SECTION HEADING -->
             <div class="section-heading">
 
                 <div>
+
                     <p class="eyebrow">FRESH & DELICIOUS</p>
 
-                    <h2>Pilihan <em>Untukmu</em></h2>
+                    <h2>
+                        Pilihan <em>Untukmu</em>
+                    </h2>
+
                 </div>
 
             </div>
 
 
-            <!-- PENCARIAN DAN FILTER MENU -->
+            <!-- SEARCH AND MENU FILTER -->
             <div class="menu-controls">
 
+                <!-- MENU SEARCH -->
                 <label class="menu-search" for="menuSearch">
+
                     <span aria-hidden="true">⌕</span>
-                    <input id="menuSearch"
-                           type="search"
-                           placeholder="Cari nama menu..."
-                           autocomplete="off">
+
+                    <input
+                        id="menuSearch"
+                        type="search"
+                        placeholder="Cari nama menu..."
+                        autocomplete="off"
+                    >
+
                 </label>
 
+
+                <!-- CATEGORY FILTER -->
                 <div class="filter-row" aria-label="Filter kategori menu">
 
-                    <button class="filter-button active"
-                            type="button"
-                            data-filter="all">
+                    <button
+                        class="filter-button active"
+                        type="button"
+                        data-filter="all"
+                    >
                         Semua
                     </button>
 
-                    <button class="filter-button"
-                            type="button"
-                            data-filter="makanan">
+                    <button
+                        class="filter-button"
+                        type="button"
+                        data-filter="makanan"
+                    >
                         Makanan
                     </button>
 
-                    <button class="filter-button"
-                            type="button"
-                            data-filter="minuman">
+                    <button
+                        class="filter-button"
+                        type="button"
+                        data-filter="minuman"
+                    >
                         Minuman
                     </button>
 
@@ -170,13 +246,17 @@
             </div>
 
 
-            <!-- MENU DIBUAT OTOMATIS OLEH JAVASCRIPT -->
+            <!-- MENU GENERATED AUTOMATICALLY BY JAVASCRIPT -->
             <div class="full-menu-grid" id="menuGrid">
 
-                <p class="notice">Memuat menu...</p>
+                <p class="notice">
+                    Memuat menu...
+                </p>
 
             </div>
 
+
+            <!-- MENU AVAILABILITY NOTE -->
             <p class="notice">
                 * Pilihan menu dapat berubah sesuai ketersediaan.
             </p>
@@ -191,12 +271,20 @@
 
         <div class="footer-main">
 
+            <!-- FOOTER BRAND -->
             <a class="brand" href="index.html">
-                <img src="images/logo.jpg" alt="Logo E-Cafe Engineering" class="brand-logo">
+
+                <img
+                    src="images/logo.jpg"
+                    alt="Logo E-Cafe Engineering"
+                    class="brand-logo"
+                >
+
                 <span>
                     <strong>E-Cafe Engineering</strong>
                     <small>Jurusan Teknik Polije</small>
                 </span>
+
             </a>
 
             <p>
@@ -206,8 +294,11 @@
             <a class="button button-small header-cta" href="kontak.html">
                 Hubungi Kami ↗
             </a>
+
         </div>
 
+
+        <!-- COPYRIGHT -->
         <div class="footer-bottom">
 
             © <span data-year></span> E-Cafe Engineering.
@@ -219,3 +310,4 @@
 
 </body>
 </html>
+```

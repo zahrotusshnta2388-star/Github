@@ -1,23 +1,50 @@
+
+/* =========================================
+   ROOT VARIABLE
+========================================= */
+
 :root {
     --muted: #514a43;
 }
+
+
+/* =========================================
+   SECTION LAYOUT
+========================================= */
 
 main > section {
     position: relative;
     isolation: isolate;
 }
 
-/* Keep the decorative pattern behind each section's content. */
+
+/* =========================================
+   DECORATIVE BACKGROUND PATTERN
+========================================= */
+
+/* Menempatkan pola dekoratif di belakang konten section. */
+
 main > section::after {
     position: absolute;
     inset: 0;
     z-index: -1;
-    background-image: radial-gradient(circle, rgba(215, 167, 115, .3) 1px, transparent 1.2px);
+
+    background-image: radial-gradient(
+        circle,
+        rgba(215, 167, 115, .3) 1px,
+        transparent 1.2px
+    );
+
     background-size: 24px 24px;
     content: "";
     opacity: .35;
     pointer-events: none;
 }
+
+
+/* =========================================
+   HEADING FONT WEIGHT
+========================================= */
 
 .site-intro h1,
 .hero h1,
@@ -39,6 +66,11 @@ main > section::after {
 .one-page .map-copy h2 {
     font-weight: 600;
 }
+
+
+/* =========================================
+   EMPHASIS / ITALIC HEADING
+========================================= */
 
 h1 em,
 h2 em,

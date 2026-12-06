@@ -1,4 +1,4 @@
-
+```html
 <!DOCTYPE html>
 <html lang="id">
 
@@ -6,10 +6,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="Beranda - E-Cafe Engineering, Politeknik Negeri Jember.">
+    <meta name="description"
+        content="Beranda E-Cafe Engineering, Politeknik Negeri Jember.">
 
     <title>Beranda | E-Cafe Engineering</title>
 
+    <!-- CSS -->
     <link rel="stylesheet" href="css/intro.css?v=2">
     <link rel="stylesheet" href="css/index.css?v=9">
     <link rel="stylesheet" href="css/informasi.css?v=13">
@@ -18,6 +20,8 @@
     <link rel="stylesheet" href="css/onepage.css?v=4">
     <link rel="stylesheet" href="css/readability.css?v=2">
     <link rel="stylesheet" href="css/mobile-navigation.css?v=6">
+
+    <!-- JAVASCRIPT -->
     <script src="js/intro.js?v=9" defer></script>
     <script src="js/index.js?v=7" defer></script>
     <script src="js/menu.js?v=4" defer></script>
@@ -25,36 +29,69 @@
 
 <body class="one-page">
 
+    <!-- INTRO -->
     <div class="site-intro" data-site-intro role="status" aria-live="polite">
         <div class="site-intro-content">
+
             <img class="site-intro-logo" src="images/logo.jpg" alt="">
-            <p class="site-intro-kicker">POLITEKNIK NEGERI JEMBER &middot; JURUSAN TEKNIK</p>
-            <h1>Selamat datang di<br><span>E-Cafe Engineering</span></h1>
+
+            <p class="site-intro-kicker">
+                POLITEKNIK NEGERI JEMBER &middot; JURUSAN TEKNIK
+            </p>
+
+            <h1>
+                Selamat datang di<br>
+                <span>E-Cafe Engineering</span>
+            </h1>
+
             <p class="site-intro-description">
                 Ruang kuliner dan kebersamaan dengan sajian bercita rasa Jepang.
             </p>
-            <div class="site-intro-progress" aria-hidden="true"><span></span></div>
-            <button class="intro-skip" type="button">Lewati intro</button>
+
+            <div class="site-intro-progress" aria-hidden="true">
+                <span></span>
+            </div>
+
+            <button class="intro-skip" type="button">
+                Lewati intro
+            </button>
+
         </div>
     </div>
+
 
     <!-- HEADER -->
     <header class="header home-header">
 
+        <!-- BRAND -->
         <a class="brand" href="index.html">
-            <img src="images/logo.jpg" alt="Logo E-Cafe Engineering" class="brand-logo">
+
+            <img
+                src="images/logo.jpg"
+                alt="Logo E-Cafe Engineering"
+                class="brand-logo"
+            >
 
             <span>
                 <strong>E-Cafe Engineering</strong>
                 <small>Jurusan Teknik Polije</small>
             </span>
+
         </a>
 
-        <button class="nav-toggle" aria-label="Buka menu" aria-expanded="false">
+        <!-- MOBILE NAVIGATION -->
+        <button
+            class="nav-toggle"
+            type="button"
+            aria-label="Buka menu"
+            aria-expanded="false"
+        >
             ☰
         </button>
 
+        <!-- NAVIGATION -->
         <nav class="navigation" aria-label="Navigasi utama">
+
             <a
                 class="active"
                 href="index.html"
@@ -69,6 +106,7 @@
                     </svg>
                 </span>
             </a>
+
             <a href="informasi.html" aria-label="Informasi" title="Informasi">
                 <span class="nav-icon" aria-hidden="true">
                     <svg viewBox="0 0 24 24">
@@ -78,6 +116,7 @@
                     </svg>
                 </span>
             </a>
+
             <a href="menu.html" aria-label="Menu" title="Menu">
                 <span class="nav-icon" aria-hidden="true">
                     <svg viewBox="0 0 24 24">
@@ -85,6 +124,7 @@
                     </svg>
                 </span>
             </a>
+
             <a href="kontak.html" aria-label="Kontak" title="Kontak">
                 <span class="nav-icon" aria-hidden="true">
                     <svg viewBox="0 0 24 24">
@@ -92,15 +132,18 @@
                     </svg>
                 </span>
             </a>
+
         </nav>
 
     </header>
 
 
-    <!-- MAIN CONTENT -->
+    <!-- MAIN -->
     <main>
 
-        <!-- HERO SECTION -->
+        <!-- ==============================
+             BERANDA / HERO
+        =============================== -->
         <section class="hero home-hero" id="beranda">
 
             <div class="hero-text">
@@ -134,7 +177,9 @@
         </section>
 
 
-        <!-- GALLERY SECTION -->
+        <!-- ==============================
+             GALERI E-CAFE
+        =============================== -->
         <section class="section gallery-section">
 
             <div class="section-heading">
@@ -157,32 +202,50 @@
             <div class="gallery-grid">
 
                 <figure class="gallery-card">
-                    <img src="images/areacafe.jpg" alt="Area E-Cafe" loading="lazy" decoding="async">
+                    <img src="images/areacafe.jpg"
+                        alt="Area E-Cafe"
+                        loading="lazy"
+                        decoding="async">
                     <figcaption>Area E-Cafe</figcaption>
                 </figure>
 
                 <figure class="gallery-card">
-                    <img src="images/interior.jpg" alt="Interior E-Cafe" loading="lazy" decoding="async">
+                    <img src="images/interior.jpg"
+                        alt="Interior E-Cafe"
+                        loading="lazy"
+                        decoding="async">
                     <figcaption>Interior Kafe</figcaption>
                 </figure>
 
                 <figure class="gallery-card">
-                    <img src="images/interior2.jpg" alt="Suasana E-Cafe" loading="lazy" decoding="async">
+                    <img src="images/interior2.jpg"
+                        alt="Suasana E-Cafe"
+                        loading="lazy"
+                        decoding="async">
                     <figcaption>Suasana Kafe</figcaption>
                 </figure>
 
                 <figure class="gallery-card">
-                    <img src="images/interior3.jpg" alt="Sudut E-Cafe" loading="lazy" decoding="async">
+                    <img src="images/interior3.jpg"
+                        alt="Sudut E-Cafe"
+                        loading="lazy"
+                        decoding="async">
                     <figcaption>Area Meeting</figcaption>
                 </figure>
 
                 <figure class="gallery-card">
-                    <img src="images/kasir.jpg" alt="Area kasir" loading="lazy" decoding="async">
+                    <img src="images/kasir.jpg"
+                        alt="Area kasir"
+                        loading="lazy"
+                        decoding="async">
                     <figcaption>Area Kasir</figcaption>
                 </figure>
 
                 <figure class="gallery-card">
-                    <img src="images/kaca.jpg" alt="Area kaca kafe" loading="lazy" decoding="async">
+                    <img src="images/kaca.jpg"
+                        alt="Area kaca kafe"
+                        loading="lazy"
+                        decoding="async">
                     <figcaption>Area Kafe</figcaption>
                 </figure>
 
@@ -191,7 +254,9 @@
         </section>
 
 
-        <!-- FAVORITE MENU SECTION -->
+        <!-- ==============================
+             MENU FAVORIT
+        =============================== -->
         <section class="section menu-showcase">
 
             <div class="section-heading">
@@ -268,7 +333,9 @@
         </section>
 
 
-        <!-- WHY E-CAFE SECTION -->
+        <!-- ==============================
+             KENAPA E-CAFE
+        =============================== -->
         <section class="why-section">
 
             <div class="why-photo">
@@ -287,7 +354,7 @@
                 <p class="eyebrow">KENAPA E-CAFE?</p>
 
                 <h2>
-                    <em>Tempat Singgah </em> Favorit Anak Teknik
+                    <em>Tempat Singgah</em> Favorit Anak Teknik
                 </h2>
 
                 <p>
@@ -303,10 +370,16 @@
 
         </section>
 
-        <!-- INFORMATION SECTIONS -->
+
+        <!-- ==============================
+             INFORMASI E-CAFE
+        =============================== -->
+
+        <!-- HERO INFORMASI -->
         <section class="info-hero" id="informasi">
 
             <div class="info-hero-copy">
+
                 <p class="eyebrow">E-CAFE ENGINEERING</p>
 
                 <h1>
@@ -318,21 +391,35 @@
                     Ruang kuliner dan kebersamaan di lingkungan
                     Jurusan Teknik Politeknik Negeri Jember.
                 </p>
+
             </div>
 
             <div class="info-hero-image">
-                <img src="images/interior.jpg" alt="Suasana E-Cafe Engineering" loading="lazy" decoding="async">
+                <img
+                    src="images/interior.jpg"
+                    alt="Suasana E-Cafe Engineering"
+                    loading="lazy"
+                    decoding="async"
+                >
             </div>
 
         </section>
 
+
+        <!-- CERITA E-CAFE -->
         <section class="section info-story" id="sejarah">
 
             <div class="info-story-image">
-                <img src="images/resmi2.jpg" alt="Area kasir E-Cafe Engineering" loading="lazy" decoding="async">
+                <img
+                    src="images/resmi2.jpg"
+                    alt="Area kasir E-Cafe Engineering"
+                    loading="lazy"
+                    decoding="async"
+                >
             </div>
 
             <div class="info-story-copy">
+
                 <p class="eyebrow">01 — CERITA E-CAFE</p>
 
                 <h2>
@@ -356,23 +443,32 @@
                     seperti ramen yang diracik langsung oleh salah satu dosen
                     Jurusan Teknik alumni universitas di Jepang.
                 </p>
+
             </div>
 
         </section>
 
+
+        <!-- NILAI E-CAFE -->
         <section class="info-values" id="nilai">
 
             <div class="section">
+
                 <div class="info-section-heading">
+
                     <p class="eyebrow">02 — NILAI KAMI</p>
+
                     <h2>
                         Hal sederhana yang kami
                         <em>utamakan.</em>
                     </h2>
+
                     <p>Empat hal yang membentuk pengalaman E-Cafe.</p>
+
                 </div>
 
                 <div class="info-value-grid">
+
                     <article>
                         <span>01</span>
                         <h3>Keamanan pangan (Zona KHAS)</h3>
@@ -409,85 +505,139 @@
                             servis motor gratis di REORETO Polije.
                         </p>
                     </article>
+
                 </div>
+
             </div>
 
         </section>
 
-        <section class="order-flow-section" id="alur-pesanan" aria-labelledby="order-flow-title">
+
+        <!-- ALUR PESANAN -->
+        <section
+            class="order-flow-section"
+            id="alur-pesanan"
+            aria-labelledby="order-flow-title"
+        >
+
             <div class="order-flow-content">
+
                 <div class="order-flow-heading">
+
                     <p class="eyebrow">ALUR PESANAN</p>
-                    <h2 id="order-flow-title">Pesan dengan mudah,<br><em>nikmati dengan nyaman.</em></h2>
-                    <p>Ikuti langkah layanan mandiri di E-Cafe Engineering.</p>
+
+                    <h2 id="order-flow-title">
+                        Pesan dengan mudah,<br>
+                        <em>nikmati dengan nyaman.</em>
+                    </h2>
+
+                    <p>
+                        Ikuti langkah layanan mandiri di E-Cafe Engineering.
+                    </p>
+
                 </div>
 
                 <ol class="order-flow-list">
+
                     <li class="order-flow-step">
                         <span class="order-flow-number" aria-hidden="true">01</span>
                         <div>
                             <h3>Datang ke E-Cafe</h3>
-                            <p>Kunjungi E-Cafe Engineering di area Jurusan Teknik Polije.</p>
+                            <p>
+                                Kunjungi E-Cafe Engineering di area Jurusan Teknik Polije.
+                            </p>
                         </div>
                     </li>
+
                     <li class="order-flow-step">
                         <span class="order-flow-number" aria-hidden="true">02</span>
                         <div>
                             <h3>Pilih menu</h3>
-                            <p>Lihat pilihan makanan dan minuman yang tersedia.</p>
+                            <p>
+                                Lihat pilihan makanan dan minuman yang tersedia.
+                            </p>
                         </div>
                     </li>
+
                     <li class="order-flow-step">
                         <span class="order-flow-number" aria-hidden="true">03</span>
                         <div>
                             <h3>Pesan di kasir</h3>
-                            <p>Sampaikan pilihan menu dan jumlah pesanan kepada kasir.</p>
+                            <p>
+                                Sampaikan pilihan menu dan jumlah pesanan kepada kasir.
+                            </p>
                         </div>
                     </li>
+
                     <li class="order-flow-step">
                         <span class="order-flow-number" aria-hidden="true">04</span>
                         <div>
                             <h3>Lakukan pembayaran</h3>
-                            <p>Bayar pesananmu di kasir sesuai total yang diinformasikan.</p>
+                            <p>
+                                Bayar pesananmu di kasir sesuai total yang diinformasikan.
+                            </p>
                         </div>
                     </li>
+
                     <li class="order-flow-step">
                         <span class="order-flow-number" aria-hidden="true">05</span>
                         <div>
-                            <h3>Tunggu pesanan</h3>
-                            <p>Tunggu sebentar, pesananmu sedang disiapkan.</p>
+                            <h3>Menunggu pesanan</h3>
+                            <p>
+                                Dapatkan alarm pemberitahuan saat pesanan sedang disiapkan.
+                            </p>
                         </div>
                     </li>
+
                     <li class="order-flow-step">
                         <span class="order-flow-number" aria-hidden="true">06</span>
                         <div>
-                            <h3>Ambil pesanan sendiri</h3>
-                            <p>Ambil pesananmu sendiri saat sudah siap, lalu selamat menikmati!</p>
+                            <h3>Pesanan telah siap</h3>
+                            <p>
+                                Ketika alarm berbunyi, ambil pesananmu sendiri di kasir.
+                                Selamat menikmati!
+                            </p>
                         </div>
                     </li>
+
                     <li class="order-flow-step">
                         <span class="order-flow-number" aria-hidden="true">07</span>
                         <div>
                             <h3>Bereskan setelah selesai</h3>
-                            <p>Rapikan dan bersihkan sendiri area yang kamu gunakan.</p>
+                            <p>
+                                Rapikan dan bersihkan sendiri area yang kamu gunakan.
+                            </p>
                         </div>
                     </li>
+
                 </ol>
+
             </div>
+
         </section>
 
+
+        <!-- KOLABORASI -->
         <section class="section info-collaboration">
 
             <div class="info-collab-photo">
-                <img src="images/reoreto.jpg" alt="Area E-Cafe di lingkungan kampus" loading="lazy" decoding="async">
+                <img
+                    src="images/reoreto.jpg"
+                    alt="Area E-Cafe di lingkungan kampus"
+                    loading="lazy"
+                    decoding="async"
+                >
             </div>
 
             <div class="info-collab-copy">
+
                 <p class="eyebrow">04 — KOLABORASI</p>
+
                 <h2>
                     Tumbuh bersama
                     <em>Teknik.</em>
                 </h2>
+
                 <p>
                     E-Cafe juga menjadi bagian dari aktivitas dan kolaborasi
                     di lingkungan Jurusan Teknik. Salah satu contoh yang pernah
@@ -495,11 +645,17 @@
                     dalam program promosi yang menghubungkan kegiatan kuliner dan
                     pembelajaran vokasi.
                 </p>
+
             </div>
 
         </section>
 
-        <!-- FULL MENU SECTION -->
+
+        <!-- ==============================
+             MENU LENGKAP
+        =============================== -->
+
+        <!-- MENU HERO -->
         <section class="page-heading menu-page-heading" id="menu">
 
             <div class="menu-lights" aria-hidden="true">
@@ -510,179 +666,19 @@
             </div>
 
             <div class="page-heading-copy">
+
                 <p class="eyebrow">PILIHAN UNTUKMU</p>
-                <h1>Good food,<br><em>good mood.</em></h1>
+
+                <h1>
+                    Good food,<br>
+                    <em>good mood.</em>
+                </h1>
+
                 <p>
                     Nikmati berbagai pilihan makanan dan minuman
                     dengan cita rasa terbaik dari E-Cafe Engineering.
                 </p>
+
             </div>
 
-            <div class="menu-category-note" aria-label="Jenis menu">
-                <span>PILIHAN UNTUKMU</span>
-                <p>Makanan <i>·</i> Minuman</p>
-            </div>
-
-        </section>
-
-        <section class="section menu-list-section">
-
-            <div class="section-heading">
-                <div>
-                    <p class="eyebrow">FRESH &amp; DELICIOUS</p>
-                    <h2>Pilihan <em>Untukmu</em></h2>
-                </div>
-            </div>
-
-            <div class="menu-controls">
-                <label class="menu-search" for="menuSearch">
-                    <span aria-hidden="true">⌕</span>
-                    <input id="menuSearch" type="search" placeholder="Cari nama menu..." autocomplete="off">
-                </label>
-
-                <div class="filter-row" aria-label="Filter kategori menu">
-                    <button class="filter-button active" type="button" data-filter="all">Semua</button>
-                    <button class="filter-button" type="button" data-filter="makanan">Makanan</button>
-                    <button class="filter-button" type="button" data-filter="minuman">Minuman</button>
-                </div>
-            </div>
-
-            <div class="full-menu-grid" id="menuGrid">
-                <p class="notice">Memuat menu...</p>
-            </div>
-
-            <p class="notice">* Pilihan menu dapat berubah sesuai ketersediaan.</p>
-
-        </section>
-
-        <!-- CONTACT SECTION -->
-        <section class="page-heading contact-page-heading" id="kontak">
-            <p class="eyebrow">KONTAK E-CAFE</p>
-            <h1>Kami tunggu <em>kunjunganmu.</em></h1>
-            <p>
-                Temukan ruang kuliner dan kebersamaan E-Cafe Engineering
-                di lingkungan Politeknik Negeri Jember.
-            </p>
-            <div class="menu-lights" aria-hidden="true">
-                <span class="pendant-lamp"></span>
-                <span class="pendant-lamp"></span>
-                <span class="pendant-lamp"></span>
-                <span class="pendant-lamp"></span>
-            </div>
-        </section>
-
-        <section class="section contact-layout">
-
-            <div class="contact-copy">
-                <p class="eyebrow">INFORMASI KAFE</p>
-                <h2>Yuk, mampir <em>ke E-Cafe.</em></h2>
-                <p>
-                    Kami menyambutmu untuk menikmati suasana dan sajian
-                    E-Cafe Engineering di area Jurusan Teknik.
-                </p>
-
-                <div class="contact-item">
-                    <small>LOKASI</small>
-                    <strong>Politeknik Negeri Jember</strong>
-                </div>
-
-                <div class="contact-item">
-                    <small>ALAMAT LENGKAP</small>
-                    <strong>
-                        Berada di area timur Gedung Teknik di lingkungan
-                        kampus utama Polije.
-                    </strong>
-                </div>
-
-                <div class="contact-item">
-                    <small>JAM OPERASIONAL</small>
-                    <strong>Senin–Jumat pukul 09.00–17.00 WIB.</strong>
-                </div>
-
-                <div class="contact-item">
-                    <small>MEDIA SOSIAL</small>
-                    <div class="contact-socials">
-                        <a href="https://www.instagram.com/e_cafe_polije?cnvx=ZTM1cWRsb2V6YWZo" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
-                        <a href="https://www.tiktok.com/@e_cafe_polije?_r=1&amp;_t=ZS-9BpVYxeRyeV" target="_blank" rel="noopener noreferrer">TikTok ↗</a>
-                        <a class="whatsapp-link" href="https://wa.me/628139280471" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a>
-                    </div>
-                    <span class="contact-note">Cari akun E-Cafe Engineering.</span>
-                </div>
-            </div>
-
-            <div class="contact-photo">
-                <img src="images/areacafe.jpg" alt="Foto area kafe E-Cafe Engineering" loading="lazy" decoding="async">
-                <div class="photo-label">
-                    <strong>E-Cafe Engineering</strong>
-                    <span>Politeknik Negeri Jember</span>
-                </div>
-            </div>
-
-        </section>
-
-        <section class="section map-section">
-            <div class="map-copy">
-                <p class="eyebrow">TEMUKAN LOKASI</p>
-                <h2>Temukan kami di <em>Google Maps.</em></h2>
-                <p>
-                    Lihat lokasi E-Cafe Engineering di lingkungan
-                    Politeknik Negeri Jember.
-                </p>
-                <a
-                    class="button button-small"
-                    href="https://www.google.com/maps/search/?api=1&amp;query=E-Cafe+Engineering+Politeknik+Negeri+Jember"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                >
-                    Buka Google Maps ↗
-                </a>
-            </div>
-
-            <div class="map-frame">
-                <iframe
-                    src="https://maps.google.com/maps?q=E-Cafe%20Engineering%20Politeknik%20Negeri%20Jember&amp;z=15&amp;output=embed"
-                    title="Peta lokasi E-Cafe Engineering di Politeknik Negeri Jember"
-                    loading="lazy"
-                    referrerpolicy="no-referrer-when-downgrade"
-                    allowfullscreen
-                ></iframe>
-            </div>
-        </section>
-
-    </main>
-
-
-    <!-- FOOTER -->
-    <footer class="footer">
-
-        <div class="footer-main">
-
-            <a class="brand brand-footer" href="index.html">
-
-                <img src="images/logo.jpg" alt="Logo E-Cafe Engineering" class="brand-logo">
-
-                <span>
-                    <strong>E-Cafe Engineering</strong>
-                    <small>Politeknik Negeri Jember</small>
-                </span>
-
-            </a>
-
-            <p>
-                Tempat singgah, rasa yang selalu dirindukan.
-            </p>
-
-            <a class="button button-small header-cta" href="kontak.html">
-                Hubungi Kami ↗
-            </a>
-
-        </div>
-
-        <div class="footer-bottom">
-            © <span data-year></span> E-Cafe Engineering. All rights reserved.
-        </div>
-
-    </footer>
-
-</body>
-</html>
+            <div class="menu-category-note"
