@@ -49,7 +49,7 @@
             </p>
 
             <div class="site-intro-progress" aria-hidden="true">
-                <span><
+                <span></span>
             </div>
 
             <button class="intro-skip" type="button">
@@ -64,7 +64,7 @@
     <header class="header home-header">
 
         <!-- BRAND -->
-        <a class="brand" href="index.html">
+        <a class="brand" href="#beranda">
 
             <img
                 src="images/logo.jpg"
@@ -94,7 +94,7 @@
 
             <a
                 class="active"
-                href="index.html"
+                href="#beranda"
                 aria-label="Beranda"
                 aria-current="page"
                 title="Beranda"
@@ -107,7 +107,7 @@
                 </span>
             </a>
 
-            <a href="informasi.html" aria-label="Informasi" title="Informasi">
+            <a href="#informasi" aria-label="Informasi" title="Informasi">
                 <span class="nav-icon" aria-hidden="true">
                     <svg viewBox="0 0 24 24">
                         <circle cx="12" cy="12" r="9" />
@@ -117,7 +117,7 @@
                 </span>
             </a>
 
-            <a href="menu.html" aria-label="Menu" title="Menu">
+            <a href="#menu" aria-label="Menu" title="Menu">
                 <span class="nav-icon" aria-hidden="true">
                     <svg viewBox="0 0 24 24">
                         <path d="M3 2v7a3 3 0 0 0 6 0V2M6 2v19M16 2c-2 2-3 5-3 9h6c0-4-1-7-3-9ZM16 11v10" />
@@ -125,7 +125,7 @@
                 </span>
             </a>
 
-            <a href="kontak.html" aria-label="Kontak" title="Kontak">
+            <a href="#kontak" aria-label="Kontak" title="Kontak">
                 <span class="nav-icon" aria-hidden="true">
                     <svg viewBox="0 0 24 24">
                         <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.4 19.4 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7l.5 3a2 2 0 0 1-.6 1.8L7.7 9.8a16 16 0 0 0 6.5 6.5l1.3-1.3a2 2 0 0 1 1.8-.6l3 .5a2 2 0 0 1 1.7 2Z" />
@@ -163,7 +163,7 @@
                 </p>
 
                 <div class="button-row">
-                    <a class="button" href="menu.html">
+                    <a class="button" href="#menu">
                         Jelajahi menu →
                     </a>
                 </div>
@@ -269,7 +269,7 @@
                     </h2>
                 </div>
 
-                <a class="text-link" href="menu.html">
+                <a class="text-link" href="#menu">
                     Lihat semua menu ↗
                 </a>
 
@@ -362,7 +362,7 @@
                     dan merajut cerita seru bersama teman-teman seperjuangan.
                 </p>
 
-                <a class="button button-light" href="informasi.html">
+                <a class="button button-light" href="#informasi">
                     Tentang E-Cafe →
                 </a>
 
@@ -681,4 +681,217 @@
 
             </div>
 
-            <div class="menu-category-note"
+            <div class="menu-category-note" aria-label="Jenis menu">
+
+                <span>PILIHAN UNTUKMU</span>
+
+                <p>
+                    Makanan <i>·</i> Minuman
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- MENU -->
+        <section class="section menu-list-section">
+
+            <div class="section-heading">
+
+                <div>
+                    <p class="eyebrow">FRESH &amp; DELICIOUS</p>
+                    <h2>Pilihan <em>Untukmu</em></h2>
+                </div>
+
+            </div>
+
+            <div class="menu-controls">
+
+                <label class="menu-search" for="menuSearch">
+                    <span aria-hidden="true">⌕</span>
+                    <input
+                        id="menuSearch"
+                        type="search"
+                        placeholder="Cari nama menu..."
+                        autocomplete="off"
+                    >
+                </label>
+
+                <div class="filter-row" aria-label="Filter kategori menu">
+                    <button class="filter-button active" type="button" data-filter="all">
+                        Semua
+                    </button>
+                    <button class="filter-button" type="button" data-filter="makanan">
+                        Makanan
+                    </button>
+                    <button class="filter-button" type="button" data-filter="minuman">
+                        Minuman
+                    </button>
+                </div>
+
+            </div>
+
+            <div class="full-menu-grid" id="menuGrid">
+                <p class="notice">Memuat menu...</p>
+            </div>
+
+            <p class="notice">
+                * Pilihan menu dapat berubah sesuai ketersediaan.
+            </p>
+
+        </section>
+
+
+        <!-- KONTAK -->
+        <section class="page-heading contact-page-heading" id="kontak">
+
+            <p class="eyebrow">KONTAK E-CAFE</p>
+            <h1>Kami tunggu <em>kunjunganmu.</em></h1>
+            <p>
+                Temukan ruang kuliner dan kebersamaan E-Cafe Engineering
+                di lingkungan Politeknik Negeri Jember.
+            </p>
+
+            <div class="menu-lights" aria-hidden="true">
+                <span class="pendant-lamp"></span>
+                <span class="pendant-lamp"></span>
+                <span class="pendant-lamp"></span>
+                <span class="pendant-lamp"></span>
+            </div>
+
+        </section>
+
+        <section class="section contact-layout">
+
+            <div class="contact-copy">
+
+                <p class="eyebrow">INFORMASI KAFE</p>
+                <h2>Yuk, mampir <em>ke E-Cafe.</em></h2>
+                <p>
+                    Kami menyambutmu untuk menikmati suasana dan sajian
+                    E-Cafe Engineering di area Jurusan Teknik.
+                </p>
+
+                <div class="contact-item">
+                    <small>LOKASI</small>
+                    <strong>Politeknik Negeri Jember</strong>
+                </div>
+
+                <div class="contact-item">
+                    <small>ALAMAT LENGKAP</small>
+                    <strong>
+                        Berada di area timur Gedung Teknik di lingkungan kampus utama Polije.
+                    </strong>
+                </div>
+
+                <div class="contact-item">
+                    <small>JAM OPERASIONAL</small>
+                    <strong>Senin–Jumat pukul 09.00–17.00 WIB.</strong>
+                </div>
+
+                <div class="contact-item">
+                    <small>MEDIA SOSIAL</small>
+                    <div class="contact-socials">
+                        <a
+                            href="https://www.instagram.com/e_cafe_polije?cnvx=ZTM1cWRsb2V6YWZo"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >Instagram ↗</a>
+                        <a
+                            href="https://www.tiktok.com/@e_cafe_polije?_r=1&amp;_t=ZS-9BpVYxeRyeV"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >TikTok ↗</a>
+                        <a
+                            class="whatsapp-link"
+                            href="https://wa.me/628139280471"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >WhatsApp ↗</a>
+                    </div>
+                    <span class="contact-note">Cari akun E-Cafe Engineering.</span>
+                </div>
+
+            </div>
+
+            <div class="contact-photo">
+                <img
+                    src="images/areacafe.jpg"
+                    alt="Foto area kafe E-Cafe Engineering"
+                    loading="lazy"
+                    decoding="async"
+                >
+                <div class="photo-label">
+                    <strong>E-Cafe Engineering</strong>
+                    <span>Politeknik Negeri Jember</span>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="section map-section">
+
+            <div class="map-copy">
+                <p class="eyebrow">TEMUKAN LOKASI</p>
+                <h2>Temukan kami di <em>Google Maps.</em></h2>
+                <p>
+                    Lihat lokasi E-Cafe Engineering di lingkungan
+                    Politeknik Negeri Jember.
+                </p>
+                <a
+                    class="button button-small"
+                    href="https://www.google.com/maps/search/?api=1&amp;query=E-Cafe+Engineering+Politeknik+Negeri+Jember"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    Buka Google Maps ↗
+                </a>
+            </div>
+
+            <div class="map-frame">
+                <iframe
+                    src="https://maps.google.com/maps?q=E-Cafe%20Engineering%20Politeknik%20Negeri%20Jember&amp;z=15&amp;output=embed"
+                    title="Peta lokasi E-Cafe Engineering di Politeknik Negeri Jember"
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    allowfullscreen
+                ></iframe>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+
+        <div class="footer-main">
+
+            <a class="brand brand-footer" href="#beranda">
+                <img
+                    src="images/logo.jpg"
+                    alt="Logo E-Cafe Engineering"
+                    class="brand-logo"
+                >
+                <span>
+                    <strong>E-Cafe Engineering</strong>
+                    <small>Jurusan Teknik Polije</small>
+                </span>
+            </a>
+
+            <p>Tempat singgah, rasa yang selalu dirindukan.</p>
+
+            <a class="button button-small header-cta" href="#kontak">
+                Hubungi Kami ↗
+            </a>
+
+        </div>
+
+        <div class="footer-bottom">
+            © <span data-year></span> E-Cafe Engineering. All rights reserved.
+        </div>
+
+    </footer>
+
+</body>
+</html>

@@ -3,7 +3,7 @@ const navigation = document.querySelector('.navigation');
 
 if (navToggle && navigation) {
     const navigationLinks = Array.from(navigation.querySelectorAll('a[aria-label]'));
-    const updateActiveNavigation = (page, syncAddress = false) => {
+    const updateActiveNavigation = (page, syncPageTitle = false) => {
         const activeLink = navigationLinks.find(
             link => link.getAttribute('aria-label').toLowerCase() === page
         ) || navigationLinks[0];
@@ -20,14 +20,7 @@ if (navToggle && navigation) {
             }
         });
 
-        if (syncAddress && activeLink) {
-            const destination = new URL(activeLink.getAttribute('href'), window.location.href);
-
-            // Replace the address without adding a history entry for every scroll update.
-            if (destination.pathname !== window.location.pathname || window.location.hash) {
-                window.history.replaceState(window.history.state, '', destination.pathname);
-            }
-
+        if (syncPageTitle && activeLink) {
             document.title = `${activeLink.getAttribute('aria-label')} | E-Cafe Engineering`;
         }
     };
@@ -55,7 +48,7 @@ if (navToggle && navigation) {
             ['beranda', '#beranda, .gallery-section, .menu-showcase, .why-section'],
             ['informasi', '#informasi, #sejarah, #nilai, .order-flow-section, .info-collaboration'],
             ['menu', '#menu, .menu-list-section'],
-            ['kontak', '#kontak, .contact-layout, .map-section']
+            ['kontak', '#kontak, .contact-layout, .map-section, .footer']
         ].flatMap(([page, selector]) =>
             Array.from(document.querySelectorAll(selector), element => ({ page, element }))
         );
@@ -74,7 +67,7 @@ if (navToggle && navigation) {
 
         const navigationObserver = new IntersectionObserver(
             updateNavigationFromScroll,
-            { rootMargin: '-25% 0px -65% 0px' }
+            { rootMargin: '-49% 0px -49% 0px' }
         );
 
         navigationSections.forEach(({ element }) => navigationObserver.observe(element));
