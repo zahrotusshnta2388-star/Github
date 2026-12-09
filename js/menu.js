@@ -138,7 +138,24 @@ if (!document.body.classList.contains('one-page')) {
    FORMAT: nama_menu.jpg
 ========================================= */
 
+const MENU_IMAGE_OVERRIDES = {
+    'Avocado Coffee': 'matcha_coffee.jpg',
+    'Choco Pudding': 'milky_pudding.jpg',
+    'Karage Volcano': 'karage_garlic_spicy.jpg',
+    'Karage Barbeque': 'karage_original.jpg',
+    'Mix Platter': 'skin_karage.jpg',
+    'Nasi Nori': 'katsu_original.jpg',
+    'Tempe Selimut': 'cireng.jpg',
+    'Shio Ramen': 'Shio_Ramen.jpg',
+    'Tare Tori': 'Tare_Tori.jpg'
+};
+
 function getMenuImage(nama) {
+    const imageOverride = MENU_IMAGE_OVERRIDES[nama];
+
+    if (imageOverride) {
+        return `images/menu/${imageOverride}`;
+    }
 
     const namaFile = nama
         .toLowerCase()
